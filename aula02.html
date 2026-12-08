@@ -1,0 +1,453 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Agência Relâmpago</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap">
+<script>try{var t=localStorage.getItem("site_theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+<link rel="stylesheet" href="assets/aula.css">
+</head>
+<body>
+<!-- Página gerada por _fonte/gerar.py a partir de _fonte/a02.py: edite a fonte, não este arquivo. -->
+<header class="snav"><div class="in"><a class="brand" href="./"><span>Marketing Digital com IA</span></a><nav class="lk" aria-label="Site"><a href="./">Aulas</a></nav><span class="crumb">Aula 02</span><button type="button" class="themebtn" id="themeBtn" aria-label="Alternar entre modo claro e escuro" title="Modo claro ou escuro"><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></svg><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg></button></div></header>
+<div class="bar" role="region" aria-label="Cronômetro e progresso">
+  <div class="bar-in">
+    <div class="timer">
+      <span class="clock" id="clock">--:--</span>
+      <span class="lbl" id="clockLbl">Nenhuma etapa em andamento</span>
+      <button class="btn sm" id="tPause" hidden>Pausar</button>
+      <button class="btn sm" id="tReset" hidden>Zerar</button>
+    </div>
+    <div class="prog"><div class="track"><div class="fill" id="progFill"></div></div><span id="progTxt">0/0</span></div>
+  </div>
+</div>
+
+<div class="wrap">
+  <header class="top">
+    <p class="eyebrow">Marketing Digital com IA · Aula 02 · Mini campanha com IA</p>
+    <h1>Agência Relâmpago</h1>
+    <p class="lede">Hoje a turma vira uma agência. Cada grupo recebe um cliente do bairro e, ao final da aula, consegue <strong>entregar uma mini campanha feita com IA e revisada por gente</strong>: persona, 3 posts no Canva e o calendário da semana.</p>
+    <p class="muted" style="font-size:.88rem">Palavras sublinhadas com pontilhado têm explicação: toque nelas. A lista completa fica no fim da página.</p>
+    <div class="chips"><span class="chip">4 horas · 2 atividades</span><span class="chip">Grupos de 3 ou 4</span><span class="chip">IA de texto + Canva</span><span class="chip">Entrega: link do Canva</span></div>
+    <p class="biblink">As legendas saem da IA de texto do laboratório e os posts são montados no Canva (conta educacional). A <a href="#lab">bancada</a> tem o quiz, o sorteio dos clientes, os prompts prontos, a revisão humana e o simulador de resultados.</p>
+    <aside class="format" aria-labelledby="h-fmt">
+      <div><p class="eyebrow">Formato</p><h3 id="h-fmt">Grupos de 3 ou 4: cada grupo é uma agência</h3></div>
+      <div class="roles"><div class="role"><strong>Atendimento</strong><p>Conversa com a IA: cola, ajusta e roda os prompts.</p></div><div class="role"><strong>Redação</strong><p>Escreve, corta e revisa as legendas.</p></div><div class="role"><strong>Arte</strong><p>Monta os posts no Canva e gera as imagens.</p></div><div class="role"><strong>Estratégia</strong><p>Cuida do calendário e apresenta na feira. Em grupos de 3, acumula a Arte.</p></div></div>
+      <ul class="tight"><li>Os papéis podem trocar entre as atividades.</li><li>Passos com o selo <span class="xtra">Desafio extra</span> são opcionais: façam se sobrar tempo.</li></ul>
+    </aside>
+  </header>
+
+  <section aria-labelledby="h-brief">
+    <p class="eyebrow sec-eb">01 · O pedido</p><h2 id="h-brief">As duas atividades de hoje</h2>
+    <div class="acts">
+      <div class="grid2">
+        <div class="brief">
+          <div class="act-h"><p class="eyebrow">Atividade 1 · Bloco 1 · 35 min</p></div>
+          <h3>Para Quem Estamos Falando?</h3>
+          <blockquote>Um comerciante do bairro procurou a agência: o movimento caiu e ele não sabe falar com quem compra. Antes de criar qualquer post, a agência precisa saber <strong>exatamente para quem está escrevendo</strong>.</blockquote>
+          <details class="exdet">
+            <summary>No exemplo: Padaria Pão da Vila</summary>
+            <div>
+              <p class="note">É um modelo de como a resposta pode ficar, não um gabarito. O cliente de vocês é outro.</p>
+              <p><strong>Cliente:</strong> Padaria Pão da Vila. O pão das 17h sobra todo dia.</p>
+              <p><strong>Rodada 1 (prompt do grupo):</strong> "crie uma persona para uma padaria". A IA devolveu uma "Maria, 35 anos, ama pão artesanal" genérica, que serviria para qualquer padaria do país.</p>
+              <p><strong>Rodada 3 (montador):</strong> com o problema, o público e o tom do cliente, saiu o <strong>Seu Roberto, 52 anos</strong>, motorista de aplicativo, que passa na frente da padaria às 17h30 voltando para casa e compra pão para a família. Objeção: "à tarde o pão já está duro".</p>
+              <p class="muted"><strong>Por que funciona:</strong> a persona boa explica o problema do cliente (o pão das 17h) e já sugere a campanha: "fornada fresquinha às 17h".</p>
+            </div>
+          </details>
+        </div>
+        <div class="side">
+          <div class="box yours">
+            <h3>Entrega</h3>
+            <p><strong>Persona</strong> com nome, idade, rotina, desejos e objeções, escolhida depois do duelo de prompts.</p>
+          </div>
+          <div class="box">
+            <h3>Pronto quando</h3>
+            <ul class="tight"><li>O grupo comparou as 3 rodadas do duelo e disse qual foi a melhor e por quê.</li><li>A persona tem nome, idade, rotina, desejos e objeções.</li><li>O grupo corrigiu pelo menos uma coisa que a IA inventou.</li></ul>
+          </div>
+          <div class="box">
+            <h3>Erros comuns</h3>
+            <ul class="tight"><li><strong>Persona genérica:</strong> "mulheres de 18 a 60" não é persona. Ela precisa de nome e rotina.</li><li><strong>Aceitar tudo que a IA diz:</strong> ela inventa hábitos que não combinam com o bairro. Confiram.</li></ul>
+          </div>
+        </div>
+      </div>
+      <div class="grid2">
+        <div class="brief">
+          <div class="act-h"><p class="eyebrow">Atividade 2 · Bloco 2 · 65 min</p></div>
+          <h3>A Primeira Semana do Cliente</h3>
+          <blockquote>O cliente quer começar na segunda-feira. A agência precisa entregar <strong>3 posts e o calendário da semana</strong>. A IA ajuda no rascunho, mas quem assina é o grupo.</blockquote>
+          <details class="exdet">
+            <summary>No exemplo: Padaria Pão da Vila</summary>
+            <div>
+              <p class="note">É um modelo de como a resposta pode ficar, não um gabarito. O cliente de vocês é outro.</p>
+              <p><strong>Post 1 (AIDA):</strong> "Sabe aquele cheirinho de pão saindo do forno? Às 17h ele está te esperando. Fornada nova todo fim de tarde, para chegar em casa com pão quentinho. Passa aqui na volta do trabalho! 🥖"</p>
+              <p><strong>Arte:</strong> modelo de post do Instagram no Canva, foto da Mídia Mágica de pães numa bancada de madeira ao fim da tarde, chamada "Fornada das 17h".</p>
+              <p><strong>Calendário:</strong> segunda (reels mostrando a fornada, alcance), quarta (carrossel "3 jeitos de usar o pão de ontem", engajamento), sexta (stories com o link do WhatsApp, venda).</p>
+              <p class="muted"><strong>Por que funciona:</strong> cada post tem um objetivo diferente e todos falam com o Seu Roberto.</p>
+            </div>
+          </details>
+        </div>
+        <div class="side">
+          <div class="box yours">
+            <h3>Entrega</h3>
+            <p><strong>Link do design no Canva</strong> com os 3 posts, a persona e o calendário da semana.</p>
+          </div>
+          <div class="box">
+            <h3>Pronto quando</h3>
+            <ul class="tight"><li>3 legendas revisadas, cada uma com chamada para ação.</li><li>3 artes no Canva.</li><li>Calendário com formato, horário e objetivo de cada dia.</li><li>Cada post passou pelas 3 perguntas da revisão humana.</li></ul>
+          </div>
+          <div class="box">
+            <h3>Erros comuns</h3>
+            <ul class="tight"><li><strong>Copiar e colar sem ler:</strong> a IA inventa preço, prêmio e depoimento com confiança.</li><li><strong>Imagem que promete demais:</strong> o produto da foto precisa ser o produto real.</li><li><strong>Todos os posts iguais:</strong> misturem alcance, engajamento e venda.</li></ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="h-steps">
+    <div>
+      <p class="eyebrow sec-eb">02 · Execução</p><h2 id="h-steps">Passo a passo</h2>
+      <p class="muted">A Direção lê cada etapa em voz alta e o Tempo inicia o cronômetro. Marquem os passos ao concluir: o progresso fica salvo neste navegador.</p>
+    </div>
+    <div class="stages" id="stages"></div>
+  </section>
+
+  <section aria-labelledby="h-lab" id="lab">
+    <div>
+      <p class="eyebrow sec-eb">03 · Laboratório</p><h2 id="h-lab">Bancada da agência</h2>
+      <p class="muted">Quiz da retomada, sorteio dos clientes, montador de prompts, revisão humana e o simulador de resultados do fechamento. O que a turma faz aqui fica salvo neste navegador.</p>
+    </div>
+    <div class="tabs" role="tablist" aria-label="Ferramentas da bancada">
+      <button role="tab" id="tabQ" aria-controls="panelQ">Quiz</button>
+      <button role="tab" id="tabC" aria-controls="panelC">Clientes</button>
+      <button role="tab" id="tabP" aria-controls="panelP">Prompts</button>
+      <button role="tab" id="tabR" aria-controls="panelR">Revisão</button>
+      <button role="tab" id="tabS" aria-controls="panelS">Resultados</button>
+    </div>
+
+    <div class="labpanel" id="panelQ" role="tabpanel" aria-labelledby="tabQ">
+      <div class="lab">
+        <div class="controls">
+          <div class="rowcard"><div class="rh"><span id="qN"></span></div>
+            <p id="qT" style="font-family:var(--f-display);font-weight:700;font-size:1.35rem;line-height:1.2;margin:0"></p>
+            <div class="checks" id="qO"></div>
+          </div>
+          <div class="labrow"><button type="button" class="btn primary" id="qShow">Mostrar resposta</button><button type="button" class="btn" id="qPrev">Anterior</button><button type="button" class="btn" id="qNext">Próxima</button></div>
+        </div>
+        <div class="preview">
+          <p class="eyebrow">Por que a resposta é essa</p>
+          <div class="outtxt" id="qWhy" data-empty='Clique em "Mostrar resposta".'></div>
+          <p class="muted" style="font-size:.85rem">A turma responde levantando a mão. Serve para descobrir o que ficou da primeira aula.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="labpanel" id="panelC" role="tabpanel" aria-labelledby="tabC" hidden>
+      <div class="labrow"><div class="field" style="min-width:140px"><label for="nG">Quantos grupos</label><select id="nG"></select></div><button type="button" class="btn primary" id="bSort" style="align-self:end">Sortear clientes</button></div>
+      <div id="cards" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px"></div>
+    </div>
+
+    <div class="labpanel" id="panelP" role="tabpanel" aria-labelledby="tabP" hidden>
+      <div class="lab">
+        <div class="controls">
+          <div class="field"><label for="pC">Cliente</label><select id="pC"></select></div>
+          <div class="field"><label for="pT">Tarefa</label><select id="pT"></select></div>
+          <div class="rowcard"><div class="rh"><span>Duelo de prompts</span></div>
+            <p style="margin:0"><strong>Rodada 1:</strong> o prompt do grupo, em uma linha, sem ajuda.</p>
+            <p style="margin:0"><strong>Rodada 2:</strong> a mesma linha no <a href="https://promptcowboy.ai" target="_blank" rel="noopener">Prompt Cowboy ↗</a>, rodando o resultado na IA.</p>
+            <p style="margin:0"><strong>Rodada 3:</strong> o prompt "Persona" deste montador. Comparem as 3 respostas.</p>
+          </div>
+        </div>
+        <div class="preview">
+          <p class="eyebrow">Prompt pronto</p>
+          <div class="outtxt" id="pOut"></div>
+          <div class="labrow"><button type="button" class="btn primary" id="cpP">Copiar prompt</button><span class="toast" id="toastP" role="status"></span></div>
+          <p class="muted" style="font-size:.82rem">Bom prompt tem papel, contexto, tarefa e formato. O de imagem vai na Mídia Mágica do Canva.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="labpanel" id="panelR" role="tabpanel" aria-labelledby="tabR" hidden>
+      <div class="lab">
+        <div class="controls">
+          <p class="eyebrow">Revisão humana de cada post</p>
+          <div id="ckList" style="display:grid;gap:8px"></div>
+          <div class="checks" id="ckMsg"></div>
+          <div class="labrow"><button type="button" class="btn" id="ckClr">Próximo post (desmarcar)</button></div>
+        </div>
+        <div class="preview">
+          <p class="eyebrow">Casos para discutir (fictícios)</p>
+          <div id="cases" style="display:grid;gap:10px"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="labpanel" id="panelS" role="tabpanel" aria-labelledby="tabS" hidden>
+      <p class="muted" style="margin:0">Cada grupo diz o formato do seu melhor post. O simulador mostra números de uma semana fictícia. Pergunta para a turma: qual funcionou melhor, e melhor para quê?</p>
+      <div id="simIn" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px"></div>
+      <div class="labrow"><button type="button" class="btn primary" id="bSim">Simular a semana</button></div>
+      <div class="tablewrap"><table id="simT"></table></div>
+      <div class="stat" style="grid-template-columns:repeat(auto-fit,minmax(180px,1fr))">
+        <div><b>Alcance</b><span>Quantas pessoas viram o post.</span></div>
+        <div><b>Engajamento</b><span>Curtidas, comentários, salvamentos e compartilhamentos, dividido pelo alcance.</span></div>
+        <div><b>Salvamentos</b><span>Sinal de conteúdo útil: a pessoa quer ver de novo.</span></div>
+        <div><b>Cliques</b><span>Quem foi do post para o WhatsApp ou a loja. O mais perto de venda.</span></div>
+      </div>
+      <p class="muted" style="font-size:.82rem;margin:0">Números simulados para discussão em aula, sem relação com plataformas reais.</p>
+    </div>
+
+  </section>
+
+  <section aria-labelledby="h-rub">
+    <div>
+      <p class="eyebrow sec-eb">04 · Autoavaliação</p><h2 id="h-rub">Rubrica do grupo</h2>
+      <p class="muted">O grupo clica no nível que descreve a entrega em cada critério. O professor usa a mesma tabela na correção da campanha.</p>
+    </div>
+    <div class="tablewrap"><table id="rubric"><thead><tr><th>Critério</th><th>Em construção</th><th>Pronto</th><th>Além</th></tr></thead><tbody></tbody></table></div>
+    <div class="verdict" id="verdict"></div>
+  </section>
+
+  <section aria-labelledby="h-talk">
+    <div><p class="eyebrow sec-eb">05 · Fechamento</p><h2 id="h-talk">Conversa com a turma</h2></div>
+    <div class="talk"><ol><li>Que recomendação de app ou rede social já acertou em cheio o que vocês queriam? E qual errou feio?</li><li>No duelo de prompts, o que fez a resposta melhorar?</li><li>Em que momento a IA mais ajudou, e em qual mais atrapalhou?</li><li>Se o post com mais curtidas não trouxe nenhum cliente, ele funcionou?</li></ol></div>
+  </section>
+
+  <section aria-labelledby="h-gloss" class="glosssec">
+    <details class="glossbox" id="glossbox">
+      <summary><span><h2 id="h-gloss">Termos desta aula</h2><span class="muted">Explicação rápida das palavras técnicas usadas nesta página. Clique para abrir.</span></span></summary>
+      <dl class="gloss" id="gloss"></dl>
+    </details>
+  </section>
+</div>
+<footer class="sfoot"><div class="in"><nav class="pn" aria-label="Outras aulas"><a class="prev" href="./"><small>← Voltar</small><strong>Todas as aulas</strong></a></nav><div class="bottom"><p>Marketing Digital com IA · SENAI. A campanha fica no Canva; o progresso desta página fica salvo só no navegador de quem está usando.</p><nav aria-label="Rodapé"><a href="./">Aulas</a></nav></div></div></footer>
+<div id="pop" role="tooltip" hidden></div>
+<script src="assets/aula.js"></script>
+<script>
+(function(){
+const {T,$,store,copy,checks,words,esc}=DJD;
+DJD.init({
+"n": "02",
+"G": {
+"seg": [
+"Segmentação",
+"Escolher quem vai ver o anúncio: idade, lugar, interesses."
+],
+"pers": [
+"Personalização",
+"Mudar a mensagem conforme quem está vendo."
+],
+"rec": [
+"Recomendação",
+"Sugestão de produto ou conteúdo feita por algoritmo, com base no que você e pessoas parecidas fizeram."
+],
+"persona": [
+"Persona",
+"Personagem que representa o cliente ideal, com nome, rotina e desejos."
+],
+"prompt": [
+"Prompt",
+"O pedido que a gente escreve para a IA. Bom prompt tem papel, contexto, tarefa e formato."
+],
+"copy": [
+"Copywriting",
+"Escrita que leva a pessoa a uma ação."
+],
+"aida": [
+"AIDA",
+"Atenção, Interesse, Desejo e Ação: a ordem de uma legenda que vende."
+],
+"kpi": [
+"KPI",
+"Indicador-chave de desempenho: o número que mostra se a campanha atingiu a meta."
+],
+"alc": [
+"Alcance, engajamento, salvamentos, cliques",
+"Quantos viram, quantos reagiram, quantos guardaram e quantos foram para a loja."
+]
+},
+"STAGES": [
+{
+"act": "Abertura",
+"t": "Retomada relâmpago",
+"min": 15,
+"steps": [
+"Quiz de 5 perguntas na aba <a href=\"#lab\">Quiz</a> do laboratório. A turma responde com a mão levantada: A, B ou C.",
+"Na pergunta 3, aproveitem para explicar <span data-t=\"seg\">segmentação</span>, <span data-t=\"pers\">personalização</span> e <span data-t=\"rec\">recomendação</span> com exemplos que a turma conhece (Netflix, Spotify, anúncios no Instagram).",
+"Se mais da metade errar uma pergunta, gastem 3 minutos nela antes de seguir."
+]
+},
+{
+"act": "Atividade 1 · Para Quem Estamos Falando?",
+"t": "Sorteio e briefing",
+"min": 5,
+"steps": [
+"Sorteiem os clientes na aba <a href=\"#lab\">Clientes</a> e leiam o problema, o público, o tom e a meta."
+]
+},
+{
+"act": "Atividade 1 · Para Quem Estamos Falando?",
+"t": "Duelo de prompts",
+"min": 20,
+"steps": [
+"<strong>Rodada 1:</strong> escrevam em uma linha, sem ajuda, \"crie uma persona para [cliente]\" e guardem a resposta.",
+"<strong>Rodada 2:</strong> coloquem a mesma linha no <a href=\"https://promptcowboy.ai\" target=\"_blank\" rel=\"noopener\">Prompt Cowboy</a> e rodem o resultado na IA.",
+"<strong>Rodada 3:</strong> copiem o prompt \"Persona\" da aba <a href=\"#lab\">Prompts</a> e rodem na IA.",
+"Comparem: qual resposta conhece mais o cliente? O que o prompt bom tinha que o curto não tinha?"
+]
+},
+{
+"act": "Atividade 1 · Para Quem Estamos Falando?",
+"t": "Persona final",
+"min": 10,
+"steps": [
+"Fiquem com a melhor persona e marquem tudo que a IA inventou e não combina com o cliente. Corrijam.",
+"Deem um nome à persona e escrevam em uma frase o que ela mais quer."
+]
+},
+{
+"act": "Atividade 2 · A Primeira Semana do Cliente",
+"t": "Legendas",
+"min": 25,
+"steps": [
+"Rodem o prompt \"3 legendas\" (<span data-t=\"aida\">AIDA</span>, Problema e Solução, curta).",
+"A Redação corta e ajusta cada legenda ao tom do cliente.",
+"!Usem o prompt \"Revisar um texto\" para a IA criticar a própria legenda."
+]
+},
+{
+"act": "Atividade 2 · A Primeira Semana do Cliente",
+"t": "Artes no Canva",
+"min": 25,
+"steps": [
+"No Canva: Criar um design > Post para Instagram.",
+"Gerem a imagem na <strong>Mídia Mágica</strong> com o prompt \"Imagem\" e apliquem num modelo.",
+"Escrevam a chamada curta na arte. Repitam para os 3 posts."
+]
+},
+{
+"act": "Atividade 2 · A Primeira Semana do Cliente",
+"t": "Calendário da semana",
+"min": 15,
+"steps": [
+"Rodem o prompt \"Calendário da semana\" e escolham onde entram os 3 posts.",
+"Compartilhem o design do Canva com o professor (Compartilhar > link de visualização)."
+]
+},
+{
+"act": "Fechamento",
+"t": "IA não é desculpa",
+"min": 25,
+"steps": [
+"Discutam os 3 casos da aba <a href=\"#lab\">Revisão</a>.",
+"Cada grupo passa os próprios posts pelas 3 perguntas da revisão humana e corrige o que for preciso."
+]
+},
+{
+"act": "Fechamento",
+"t": "Feira das agências",
+"min": 45,
+"steps": [
+"3 minutos por grupo: cliente, persona, os 3 posts e o calendário.",
+"A turma vota: contrataria esta agência?"
+]
+},
+{
+"act": "Fechamento",
+"t": "Quem ganhou o feed?",
+"min": 20,
+"steps": [
+"Cada grupo diz o formato do melhor post e o professor simula a semana na aba <a href=\"#lab\">Resultados</a>.",
+"Discussão: qual funcionou melhor, e melhor para quê? Gancho para a próxima aula: <span data-t=\"kpi\">KPIs</span>."
+]
+}
+]
+});
+DJD.tabs([['Q','tabQ','panelQ'],['C','tabC','panelC'],['P','tabP','panelP'],['R','tabR','panelR'],['S','tabS','panelS']]);
+const {lab,saveLab}=DJD;
+const L=lab();
+
+/* quiz */
+const QZ=[
+ ['O que diferencia o marketing digital do tradicional?',['Só o preço','Dá para medir quase tudo e falar com públicos específicos','Não precisa de estratégia'],1,'No digital, cada clique, visualização e compra pode ser medido, e a mensagem pode mudar conforme quem vê.'],
+ ['Qual destes NÃO é um canal de marketing digital?',['E-mail','Outdoor na avenida','Redes sociais'],1,'O outdoor é mídia tradicional. Os canais digitais incluem site, redes sociais, e-mail, busca e anúncios on-line.'],
+ ['Quando a Netflix sugere uma série "para você", ela está usando…',['Recomendação personalizada','Sorte','Publicidade em TV'],0,'Algoritmos olham o que você e pessoas parecidas assistiram e preveem o que você vai gostar. É IA aplicada à experiência do cliente.'],
+ ['Persona é…',['O logotipo da marca','Um personagem que representa o cliente ideal, com nome, rotina e desejos','A senha da conta da empresa'],1,'A persona ajuda a escrever para alguém concreto. "Mulheres de 18 a 60" não é persona; "Carla, 34 anos, corre de manhã antes do trabalho" é.'],
+ ['Um chatbot que responde clientes no WhatsApp às 3h da manhã é um exemplo de…',['Automação com IA','Pirataria','Marketing de rua'],0,'Automação faz tarefas repetitivas sem uma pessoa do outro lado. A IA deixa a conversa mais natural, mas alguém precisa revisar o que ela responde.']
+];
+let qi=0,qs=false;
+function quiz(){const q=QZ[qi];$('qN').textContent=`Pergunta ${qi+1} de ${QZ.length}`;$('qT').textContent=q[0];
+ $('qO').innerHTML=q[1].map((o,k)=>`<div class="check ${qs&&k===q[2]?'ok':'info'}"><b class="tag">${'ABC'[k]}</b><span>${esc(o)}</span></div>`).join('');
+ $('qWhy').textContent=qs?q[3]:'';$('qShow').textContent=qs?'Esconder resposta':'Mostrar resposta'}
+$('qShow').onclick=()=>{qs=!qs;quiz()};$('qNext').onclick=()=>{qi=(qi+1)%QZ.length;qs=false;quiz()};$('qPrev').onclick=()=>{qi=(qi+QZ.length-1)%QZ.length;qs=false;quiz()};quiz();
+
+/* clientes */
+const CL=[
+ {n:'Padaria Pão da Vila',s:'Padaria de bairro',p:'As vendas caem à tarde. O pão das 17h sobra todo dia.',pub:'Moradores do bairro, famílias e quem volta do trabalho',tom:'Acolhedor e de vizinho',o:'Encher a fornada das 17h'},
+ {n:'Academia Ritmo Forte',s:'Academia pequena',p:'Muita gente se matricula em janeiro e some em março.',pub:'Adultos de 25 a 45 que querem começar a se exercitar',tom:'Motivador, sem humilhar ninguém',o:'Fazer o aluno voltar e indicar amigos'},
+ {n:'Pet Shop Focinho Feliz',s:'Banho, tosa e ração',p:'O concorrente da avenida cobra menos no banho.',pub:'Tutores de cães e gatos do bairro',tom:'Carinhoso e divertido',o:'Mostrar por que o banho vale o preço'},
+ {n:'Brechó Segunda Chance',s:'Roupas usadas',p:'Os jovens acham que brechó é "roupa velha".',pub:'Jovens de 16 a 25 que ligam para estilo e para o planeta',tom:'Descolado e consciente',o:'Trazer o público jovem para a loja'},
+ {n:'Oficina do Seu Zé',s:'Mecânica de carros',p:'Clientes têm medo de serem enganados no orçamento.',pub:'Motoristas da região, muitos com carro antigo',tom:'Direto e honesto',o:'Ganhar confiança e agendamentos'},
+ {n:'Sabor de Casa Marmitas',s:'Marmitas por encomenda',p:'Só os mesmos 20 clientes pedem; o WhatsApp não cresce.',pub:'Quem trabalha nas empresas e comércios perto',tom:'Prático e caseiro',o:'Novos pedidos pelo WhatsApp'},
+ {n:'Tênis & Quadra',s:'Loja de tênis esportivos',p:'As pessoas experimentam na loja e compram mais barato na internet.',pub:'Corredores amadores e jogadores de futebol de fim de semana',tom:'Técnico e próximo',o:'Fechar a venda na loja'},
+ {n:'Studio Unhas da Lu',s:'Manicure e nail design',p:'A agenda fica vazia de segunda a quarta.',pub:'Mulheres de 18 a 50 do bairro',tom:'Próximo e caprichoso',o:'Lotar o começo da semana'}
+];
+let pick=Array.isArray(L.pick)?L.pick:[];
+$('nG').innerHTML=[3,4,5,6,7,8].map(n=>`<option ${n===(L.nG||6)?'selected':''}>${n}</option>`).join('');
+function cards(){
+ $('cards').innerHTML=pick.length?pick.map((k,g)=>{const c=CL[k];return `<div class="rowcard"><div class="rh"><span>Grupo ${g+1}</span></div><strong style="font-family:var(--f-display);font-size:1.15rem">${esc(c.n)}</strong><span><b>O quê:</b> ${esc(c.s)}</span><span><b>Problema:</b> ${esc(c.p)}</span><span><b>Público:</b> ${esc(c.pub)}</span><span><b>Tom:</b> ${esc(c.tom)}</span><span><b>Meta:</b> ${esc(c.o)}</span></div>`}).join('')
+  :'<p class="muted">Escolham quantos grupos e cliquem em "Sortear clientes".</p>';
+}
+$('nG').onchange=()=>{L.nG=+$('nG').value;saveLab();if(!pick.length)simIn()};
+$('bSort').onclick=()=>{const a=CL.map((_,k)=>k);for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}pick=a.slice(0,+$('nG').value);L.pick=pick;L.nG=+$('nG').value;saveLab();cards();opts();simIn()};
+
+/* prompts */
+const TK={
+ persona:['Persona',c=>`Você é um estrategista de marketing digital.\n\nCliente: ${c.n} (${c.s}).\nProblema: ${c.p}\nPúblico: ${c.pub}.\n\nCrie 1 persona para este cliente com: nome, idade, profissão, rotina de um dia comum, 3 desejos, 3 medos ou objeções de compra, redes sociais que usa e em que horário.\nResponda em tópicos curtos, em português do Brasil.`],
+ legenda:['3 legendas (AIDA e Problema e Solução)',c=>`Você é redator de redes sociais.\n\nCliente: ${c.n} (${c.s}).\nPúblico: ${c.pub}.\nTom de voz: ${c.tom}.\nMeta: ${c.o}.\n\nEscreva 3 legendas de Instagram:\n1. Usando AIDA (Atenção, Interesse, Desejo, Ação).\n2. Usando Problema e Solução, a partir deste problema: ${c.p}\n3. Uma legenda curta (até 2 linhas) com uma chamada para ação clara.\n\nCada legenda com no máximo 3 emojis e no máximo 3 hashtags. Não invente preços, prêmios nem depoimentos.`],
+ imagem:['Imagem (Mídia Mágica do Canva)',c=>`Foto realista de ${c.s.toLowerCase()} de bairro, um momento do dia a dia que mostre: ${c.o.toLowerCase()}. Luz natural, cores quentes, clima ${c.tom.toLowerCase()}. Sem texto escrito, sem logotipos e sem rostos de pessoas famosas.\n\nNo Canva: Criar um design > Post para Instagram > Apps > Mídia Mágica > cole o texto acima > estilo Foto > Gerar.`],
+ calendario:['Calendário da semana',c=>`Você é social media.\n\nMonte o calendário de uma semana (segunda a domingo) para o Instagram do ${c.n} (${c.s}).\nPúblico: ${c.pub}.\nMeta: ${c.o}.\n\nPara cada dia: formato (post, carrossel, reels ou stories), tema, melhor horário e o objetivo do post (alcance, engajamento ou venda).\nResponda em tabela. No fim, explique em 2 frases por que escolheu esses horários.`],
+ revisao:['Revisar um texto',c=>`Revise a legenda abaixo, escrita para o ${c.n}.\nAponte: (1) informação que pode ser falsa ou exagerada, (2) palavras que não combinam com o tom "${c.tom.toLowerCase()}", (3) algo que pode ofender ou excluir alguém.\nDepois, reescreva a legenda corrigida.\n\nLegenda:\n[cole aqui]`]
+};
+$('pT').innerHTML=Object.entries(TK).map(([k,v])=>`<option value="${k}">${esc(v[0])}</option>`).join('');
+function opts(){const cur=$('pC').value;const list=pick.length?pick:CL.map((_,k)=>k);$('pC').innerHTML=list.map((k,g)=>`<option value="${k}">${pick.length?'Grupo '+(g+1)+' · ':''}${esc(CL[k].n)}</option>`).join('');if(list.map(String).includes(cur))$('pC').value=cur;prompt()}
+function prompt(){$('pOut').textContent=TK[$('pT').value][1](CL[+$('pC').value])}
+$('pC').onchange=prompt;$('pT').onchange=prompt;
+$('cpP').onclick=()=>copy($('pOut').textContent,$('toastP'),'Copiado. Cole na ferramenta de IA.');
+
+/* revisão */
+const CK=['É verdade? Nada de preço, prêmio, depoimento ou "o melhor do Brasil" que o cliente não confirmou.','Combina com a marca? O tom é o do cliente, não o "jeito de robô" da IA.','Respeita o público? Ninguém ridicularizado, enganado ou excluído; nada de rosto real sem permissão.'];
+$('ckList').innerHTML=CK.map((t,k)=>`<label class="rowcard" style="grid-template-columns:auto minmax(0,1fr);align-items:start;cursor:pointer"><input type="checkbox" id="ck${k}" style="width:20px;height:20px;margin-top:2px;accent-color:var(--accent)"><span>${esc(t)}</span></label>`).join('');
+const ckMsg=()=>{const n=CK.filter((_,k)=>$('ck'+k).checked).length;$('ckMsg').innerHTML=checks([n===3?['ok','Liberado','pode ir para a feira']:['warn',`${n} de 3`,'só publica com as 3 marcadas']])};
+CK.forEach((_,k)=>$('ck'+k).onchange=ckMsg);$('ckClr').onclick=()=>{CK.forEach((_,k)=>$('ck'+k).checked=false);ckMsg()};ckMsg();
+const CS=[
+ ['A pizza de 30 cm','Uma pizzaria gerou a foto do anúncio com IA. A pizza da imagem era enorme e cheia de recheio; a que chegou era metade disso. Avaliações de 1 estrela no mesmo dia.','Imagem gerada precisa mostrar o produto real, ou avisar que é ilustração.'],
+ ['O depoimento que ninguém deu','Uma loja pediu "5 depoimentos de clientes satisfeitos" para a IA e publicou. Um cliente de verdade perguntou quem era a "Dona Marta, 62 anos".','Depoimento inventado é propaganda enganosa. Só depoimentos reais, com autorização.'],
+ ['O sotaque da piada','A IA escreveu uma legenda "engraçada" imitando o jeito de falar de uma região do país. Metade dos seguidores achou ofensivo.','Humor gerado sem revisão pode virar preconceito. Na dúvida, corta.']
+];
+$('cases').innerHTML=CS.map(c=>`<div class="rowcard"><strong>${esc(c[0])}</strong><span>${esc(c[1])}</span><span><b>Lição:</b> ${esc(c[2])}</span></div>`).join('');
+
+/* resultados */
+const FM={reels:['Reels (vídeo curto)',[2.4,.055,.008,.004]],carrossel:['Carrossel',[1.2,.07,.03,.006]],foto:['Foto única',[1,.045,.006,.005]],stories:['Stories com link',[.7,.02,.002,.018]]};
+function simIn(){const n=pick.length||+$('nG').value,old=L.fm||{};
+ $('simIn').innerHTML=Array.from({length:n},(_,g)=>`<div class="field"><label for="fm${g}">${pick.length?esc(CL[pick[g]].n):'Grupo '+(g+1)}</label><select id="fm${g}">${Object.entries(FM).map(([k,v])=>`<option value="${k}" ${old[g]===k?'selected':''}>${v[0]}</option>`).join('')}</select></div>`).join('');
+ $('simT').innerHTML='<tbody><tr><td class="muted">Escolham o formato de cada grupo e cliquem em "Simular a semana".</td></tr></tbody>'}
+$('bSim').onclick=()=>{
+ const n=pick.length||+$('nG').value,fm={},r=()=>.75+Math.random()*.5;
+ const rows=Array.from({length:n},(_,g)=>{const k=$('fm'+g).value;fm[g]=k;const [a,e,s,c]=FM[k][1];const al=Math.round(1800*a*r()),eng=Math.round(al*e*r()),sv=Math.round(al*s*r()),ck=Math.round(al*c*r());return {nm:pick.length?CL[pick[g]].n:'Grupo '+(g+1),f:FM[k][0],al,sv,ck,tx:(eng+sv)/al}});
+ L.fm=fm;saveLab();
+ const mx=k=>Math.max(...rows.map(x=>x[k]));const M={al:mx('al'),tx:mx('tx'),sv:mx('sv'),ck:mx('ck')};
+ const c=(k,v,t)=>`<td style="text-align:right;white-space:nowrap;${v===M[k]?'color:var(--accent);font-weight:700':''}">${t}</td>`;
+ $('simT').innerHTML='<thead><tr><th>Cliente</th><th>Formato</th><th style="text-align:right">Alcance</th><th style="text-align:right">Engajamento</th><th style="text-align:right">Salvam.</th><th style="text-align:right">Cliques</th></tr></thead><tbody>'+rows.map(x=>`<tr><td>${esc(x.nm)}</td><td>${esc(x.f)}</td>${c('al',x.al,x.al.toLocaleString('pt-BR'))}${c('tx',x.tx,(x.tx*100).toFixed(1).replace('.',',')+'%')}${c('sv',x.sv,x.sv)}${c('ck',x.ck,x.ck)}</tr>`).join('')+'</tbody>';
+};
+cards();opts();simIn();
+
+DJD.terms();
+})();
+</script>
+<script src="projetor.js" defer></script>
+</body>
+</html>
