@@ -2,8 +2,6 @@
       <button role="tab" id="tabQ" aria-controls="panelQ">Quiz</button>
       <button role="tab" id="tabC" aria-controls="panelC">Clientes</button>
       <button role="tab" id="tabP" aria-controls="panelP">Prompts</button>
-      <button role="tab" id="tabR" aria-controls="panelR">Revisão</button>
-      <button role="tab" id="tabS" aria-controls="panelS">Resultados</button>
     </div>
 
     <div class="labpanel" id="panelQ" role="tabpanel" aria-labelledby="tabQ">
@@ -32,47 +30,17 @@
       <div class="lab">
         <div class="controls">
           <div class="field"><label for="pC">Cliente</label><select id="pC"></select></div>
-          <div class="field"><label for="pT">Tarefa</label><select id="pT"></select></div>
           <div class="rowcard"><div class="rh"><span>Duelo de prompts</span></div>
             <p style="margin:0"><strong>Rodada 1:</strong> o prompt do grupo, em uma linha, sem ajuda.</p>
             <p style="margin:0"><strong>Rodada 2:</strong> a mesma linha no <a href="https://promptcowboy.ai" target="_blank" rel="noopener">Prompt Cowboy ↗</a>, rodando o resultado na IA.</p>
-            <p style="margin:0"><strong>Rodada 3:</strong> o prompt "Persona" deste montador. Comparem as 3 respostas.</p>
+            <p style="margin:0"><strong>Rodada 3:</strong> o prompt deste montador. Comparem as 3 respostas.</p>
           </div>
         </div>
         <div class="preview">
           <p class="eyebrow">Prompt pronto</p>
           <div class="outtxt" id="pOut"></div>
           <div class="labrow"><button type="button" class="btn primary" id="cpP">Copiar prompt</button><span class="toast" id="toastP" role="status"></span></div>
-          <p class="muted" style="font-size:.82rem">Bom prompt tem papel, contexto, tarefa e formato. O de imagem vai na Mídia Mágica do Canva.</p>
+          <p class="muted" style="font-size:.82rem">Bom prompt tem papel, contexto, tarefa, formato e restrições.</p>
         </div>
       </div>
-    </div>
-
-    <div class="labpanel" id="panelR" role="tabpanel" aria-labelledby="tabR" hidden>
-      <div class="lab">
-        <div class="controls">
-          <p class="eyebrow">Revisão humana de cada post</p>
-          <div id="ckList" style="display:grid;gap:8px"></div>
-          <div class="checks" id="ckMsg"></div>
-          <div class="labrow"><button type="button" class="btn" id="ckClr">Próximo post (desmarcar)</button></div>
-        </div>
-        <div class="preview">
-          <p class="eyebrow">Casos para discutir (fictícios)</p>
-          <div id="cases" style="display:grid;gap:10px"></div>
-        </div>
-      </div>
-    </div>
-
-    <div class="labpanel" id="panelS" role="tabpanel" aria-labelledby="tabS" hidden>
-      <p class="muted" style="margin:0">Cada grupo diz o formato do seu melhor post. O simulador mostra números de uma semana fictícia. Pergunta para a turma: qual funcionou melhor, e melhor para quê?</p>
-      <div id="simIn" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px"></div>
-      <div class="labrow"><button type="button" class="btn primary" id="bSim">Simular a semana</button></div>
-      <div class="tablewrap"><table id="simT"></table></div>
-      <div class="stat" style="grid-template-columns:repeat(auto-fit,minmax(180px,1fr))">
-        <div><b>Alcance</b><span>Quantas pessoas viram o post.</span></div>
-        <div><b>Engajamento</b><span>Curtidas, comentários, salvamentos e compartilhamentos, dividido pelo alcance.</span></div>
-        <div><b>Salvamentos</b><span>Sinal de conteúdo útil: a pessoa quer ver de novo.</span></div>
-        <div><b>Cliques</b><span>Quem foi do post para o WhatsApp ou a loja. O mais perto de venda.</span></div>
-      </div>
-      <p class="muted" style="font-size:.82rem;margin:0">Números simulados para discussão em aula, sem relação com plataformas reais.</p>
     </div>

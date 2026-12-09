@@ -29,11 +29,19 @@ TROCAS=[
  (r'<nav aria-label="Rodapé">.*?</nav>','<nav aria-label="Rodapé"><a href="./">Aulas</a></nav>'),
 ]
 for n in sys.argv[1:] or sorted(p.stem[1:] for p in F.glob('a[0-9][0-9].py')):
-    h=m.page(m.load(n))
+    D=m.load(n); h=m.page(D)
+    # o pedido de cada atividade vai para dentro do passo a passo, logo antes dos passos dela
+    blocos=''.join(f'<div class="inbrief" id="brief{i+1}">{m.act_html(i+1,a)}</div>' for i,a in enumerate(D['acts']))
+    if D.get('guia'): blocos+=f'<div class="inbrief" id="guia">{D["guia"]}</div>'
+    h=re.sub(r'\n  <section aria-labelledby="h-brief">.*?</section>\n','\n',h,count=1,flags=re.S)
+    h=h.replace('<div class="stages" id="stages"></div>',f'<div id="briefHold">{blocos}</div>\n    <div class="stages" id="stages"></div>',1)
+    h=h.replace('<p class="eyebrow sec-eb">02 · Execução</p><h2 id="h-steps">Passo a passo</h2>','<p class="eyebrow sec-eb">01 · A aula</p><h2 id="h-steps">Atividades e passo a passo</h2>')
+    h=re.sub(r'<p class="muted">A Direção lê cada etapa.*?</p>','<p class="muted">Leiam o pedido de cada atividade antes dos passos dela. Iniciem o cronômetro de cada etapa e marquem os passos ao concluir: o progresso fica salvo neste navegador.</p>',h,count=1,flags=re.S)
+    for a,b in (('03 · Laboratório','02 · Laboratório'),('04 · Autoavaliação','03 · Autoavaliação'),('05 · Fechamento','04 · Fechamento')): h=h.replace(a,b)
     for a,b in TROCAS:
         if not re.search(a,h,re.S): print('aviso: sem trecho',a[:40])
         h=re.sub(a,(lambda mm,b=b:b(n)) if callable(b) else (lambda mm,b=b:b),h,flags=re.S)
-    rub=m.load(n).get('rub')
+    rub=D.get('rub')
     if rub: h=h.replace('<script src="assets/aula.js"></script>','<script>window.RUB_AULA='+json.dumps([[a]+b for a,b in rub],ensure_ascii=False)+';</script>\n<script src="assets/aula.js"></script>',1)
     h=h.replace('Página gerada por _fonte/gerar.py a partir de','Página gerada por _fonte/gerar.py a partir de')
     (R/f'aula{n}.html').write_text(h); print('aula',n,m.steps_count(m.load(n)),'passos')

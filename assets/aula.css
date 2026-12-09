@@ -481,3 +481,21 @@ html.is-dark .themebtn .moon{display:block}
 :root{--bg:#F3F5F9;--sunk:#E8EDF5;--line:#DCE3EE;--muted:#56627A;--ink:#141A26;--canvas:#D3DCEA;--hero:#DDE5F2;--accent:#1F5FD1;--accent-ink:#fff;--accent-soft:#E3ECFC}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0F1320;--surface:#171C2B;--sunk:#20273A;--line:#2C3550;--muted:#9AA6C0;--ink:#EEF2FA;--canvas:#252D44;--hero:#1A2134;--accent:#7FA8FF;--accent-ink:#0b1530;--accent-soft:#1E2A4A}}
 :root[data-theme="dark"]{--bg:#0F1320;--surface:#171C2B;--sunk:#20273A;--line:#2C3550;--muted:#9AA6C0;--ink:#EEF2FA;--canvas:#252D44;--hero:#1A2134;--accent:#7FA8FF;--accent-ink:#0b1530;--accent-soft:#1E2A4A}
+
+/* briefing e guia entre os passos (Marketing Digital com IA) */
+#briefHold{display:none}
+.stages>.inbrief{margin-left:-60px;position:relative;z-index:1;background:var(--bg);padding:8px 0}
+@media (max-width:720px){.stages>.inbrief{margin-left:-44px}}
+.inbrief>.sec-eb{margin:0 0 6px}
+.inbrief>h2{margin:0 0 16px}
+.pguide{display:grid;gap:14px}
+.pguide .pillar{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px 18px;display:grid;gap:8px}
+.pguide .pillar h3{margin:0;font-family:var(--f-display);font-size:1.2rem}
+.pguide .pillar h3 span{font-family:var(--f-mono);font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-right:8px}
+.pguide .pillar p{margin:0}
+.pguide .q{font-weight:600}
+.pguide .cmp{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px}
+.pguide .cmp div{border-radius:8px;padding:10px 12px;font-size:.9rem}
+.pguide .cmp .bad{background:var(--bad-bg)} .pguide .cmp .ok{background:var(--ok-bg)}
+.pguide .cmp b{display:block;font-family:var(--f-mono);font-size:.7rem;letter-spacing:.06em;text-transform:uppercase;margin-bottom:4px}
+.pguide ul{margin:0;padding-left:1.2em}

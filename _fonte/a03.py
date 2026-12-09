@@ -28,45 +28,53 @@ acts=[
 ],
 STAGES=[
  dict(act="Abertura", t="Interromper ou atrair?", min=15, steps=[
-  'Pergunta para a turma: qual foi a última propaganda que <strong>irritou</strong> vocês? E qual foi o último conteúdo de marca que vocês <strong>salvaram ou compartilharam</strong>?',
-  'Anotem no quadro em duas colunas: "interrompeu" e "eu fui atrás". Use o slide 3 para dar o nome: <span data-t="inb">inbound marketing</span>.',
-  "Avisem os grupos: hoje cada agência continua com o cliente de ontem (ou escolhe outro produto ou serviço)."]),
+  'Pensem na última propaganda que <strong>irritou</strong> vocês: onde ela apareceu e o que vocês estavam fazendo na hora?',
+  'Agora pensem no último conteúdo de uma marca que vocês <strong>salvaram ou mandaram para alguém</strong>. Por que ele valeu a pena?',
+  'Contem para a turma. A diferença entre os dois casos tem nome: <span data-t="outb">outbound</span> (interrompe) e <span data-t="inb">inbound</span> (atrai).']),
  dict(act="Abertura", t="As etapas do inbound", min=30, steps=[
-  'Slides 4 a 7: <span data-t="atr">Atrair</span>, <span data-t="conv">Converter</span>, <span data-t="rel">Relacionar</span> e <span data-t="enc">Encantar</span>. Em cada etapa, peça um exemplo para a padaria de ontem.',
-  'Jogo do funil na aba <a href="#lab">Funil</a>: o professor lê a ação, os grupos levantam a mão na etapa certa (ou em "Interrompe").',
-  "Se mais da metade errar uma ação, parem e expliquem a diferença antes de seguir."]),
- dict(act="Atividade 1 · Três Pessoas, Um Negócio", t="Escolher o negócio", min=5, steps=[
-  'Na aba <a href="#lab">Personas</a>, escolham o cliente de ontem ou "Outro produto ou serviço" e preencham o que ele vende e o problema.']),
+  'Acompanhem os slides e anotem, para cada etapa, um exemplo para o cliente do grupo: <span data-t="atr">Atrair</span>, <span data-t="conv">Converter</span>, <span data-t="rel">Relacionar</span> e <span data-t="enc">Encantar</span>.',
+  'No jogo da aba <a href="#lab">Funil</a>, leiam a ação da padaria e votem levantando a mão: em que etapa ela está? Ou ela interrompe?',
+  'Antes de ver a resposta, alguém do grupo explica o porquê do voto.']),
+ dict(act="Atividade 1 · Três Pessoas, Um Negócio", t="Escolher o negócio", min=5, before=["brief1","guia"], steps=[
+  'Abram a aba <a href="#lab">Personas</a> e escolham o cliente que o grupo usou na aula passada.',
+  'Se preferirem outro produto ou serviço, escolham "Outro produto ou serviço" e preencham o nome, o que ele vende e o problema que ele tem.']),
  dict(act="Atividade 1 · Três Pessoas, Um Negócio", t="Prompt v1 e v2", min=20, steps=[
-  'Escrevam o <strong>prompt v1</strong> do jeito de vocês, sem ajuda, rodem na IA e colem o prompt no diário.',
-  'Marquem na bancada quais partes de um bom <span data-t="prompt">prompt</span> o v1 tinha: papel, contexto, tarefa, formato e restrições.',
-  'Montem o <strong>prompt v2</strong> com as partes que faltaram, rodem e colem no diário. Comparem as duas respostas.',
-  '!Passem o v1 no <a href="https://promptcowboy.ai" target="_blank" rel="noopener">Prompt Cowboy</a> e comparem com o v2 de vocês.']),
+  'Escrevam o <strong>prompt v1</strong> do jeito de vocês, sem olhar o guia, pedindo 3 <span data-t="persona">personas</span> para o negócio. Rodem na IA.',
+  'Colem o v1 no <strong>diário de prompts</strong> da aba Personas. Ele faz parte da entrega, mesmo que tenha ficado fraco.',
+  'Releiam o v1 com o guia do bom prompt e marquem na bancada os pilares que ele tinha: papel, contexto, tarefa, formato e restrições.',
+  'Escrevam o <strong>prompt v2</strong> acrescentando os pilares que faltaram. A bancada mostra um modelo com o que faltou destacado: usem como inspiração e ajustem ao negócio de vocês.',
+  'Rodem o v2, colem no diário e comparem as duas respostas: o que melhorou?',
+  '!Colem o v1 no <a href="https://promptcowboy.ai" target="_blank" rel="noopener">Prompt Cowboy</a> e comparem o prompt que ele cria com o v2 de vocês.']),
  dict(act="Atividade 1 · Três Pessoas, Um Negócio", t="Revisar as 3 personas", min=15, steps=[
-  "Confiram: as 3 personas compram por motivos diferentes? Se duas forem parecidas, peçam à IA para trocar uma.",
-  "Riscam o que a IA inventou sem base (gastos exatos, dados de pesquisa que ninguém fez).",
-  'Escrevam o nome e o motivo de compra de cada persona nos 3 cartões da aba <a href="#lab">Personas</a>. Eles vão para a Atividade 2.']),
+  'Leiam as 3 personas e perguntem: elas compram por <strong>motivos diferentes</strong>? Se duas forem parecidas, peçam à IA para trocar uma delas e expliquem o que querem diferente.',
+  'Procurem o que a IA inventou sem base, como valores exatos ("gasta R$ 400 por mês"). Apaguem ou escrevam "hipótese" ao lado.',
+  'Preencham os 3 cartões da aba Personas com o nome, a idade e o motivo de compra de cada uma. Eles serão usados na Atividade 2.']),
  dict(act="Conteúdo", t="AIDA nas palavras-chave", min=25, steps=[
-  'Slides 9 a 13: <span data-t="aida">AIDA</span> aplicado às <span data-t="pc">palavras-chave</span> e ao <span data-t="seo">SEO</span>. Leia os exemplos do slide e peça um exemplo para a padaria.',
-  'Jogo na aba <a href="#lab">AIDA</a>: os grupos colocam 4 títulos na ordem Atenção, Interesse, Desejo e Ação.',
-  "Ligação com a próxima atividade: Atenção e Interesse ajudam a Atrair; Desejo e Ação ajudam a Converter."]),
- dict(act="Atividade 2 · O Caminho do Lead", t="Prompt de estratégias", min=15, steps=[
-  'Na aba <a href="#lab">Estratégias</a>, copiem o prompt montado com as 3 personas e rodem na IA.',
-  "Colem o prompt no diário (é parte da entrega)."]),
+  'Acompanhem os slides sobre <span data-t="aida">AIDA</span>: Atenção, Interesse, Desejo e Ação. Para cada etapa, pensem no que alguém digitaria no Google.',
+  'No jogo da aba <a href="#lab">AIDA</a>, coloquem os 4 títulos na ordem certa e cliquem em "Conferir".',
+  'Guardem esta ideia para a próxima atividade: Atenção e Interesse ajudam a <strong>Atrair</strong>; Desejo e Ação ajudam a <strong>Converter</strong>.']),
+ dict(act="Atividade 2 · O Caminho do Lead", t="Pedir as estratégias", min=15, before=["brief2"], steps=[
+  'Abram a aba <a href="#lab">Estratégias</a>. O prompt já vem com o negócio e as 3 personas que vocês preencheram.',
+  'Leiam o prompt e confiram os pilares: tem papel, contexto, tarefa, formato e restrições? Se quiserem, acrescentem algo que só vocês sabem sobre o cliente.',
+  'Rodem o prompt na IA e colem no <strong>diário de prompts da Atividade 2</strong>.']),
  dict(act="Atividade 2 · O Caminho do Lead", t="Avaliar e melhorar", min=30, steps=[
-  "Para cada persona, passem as 3 ações pela lista de avaliação da bancada: etapa certa, não interrompe, cabe no bolso, fala com a persona, é concreta.",
-  "Se alguma ação falhar, usem a sugestão da bancada para melhorar o prompt e rodem de novo. Colem a nova versão no diário.",
-  "Repitam até as 9 ações passarem. Colem o resultado final nos campos da grade 3 × 3.",
-  '!Peçam à IA uma ação de <strong>Encantar</strong> para a persona que mais compra.']),
- dict(act="Atividade 2 · O Caminho do Lead", t="Título AIDA", min=15, steps=[
-  "Para a ação de Atrair de cada persona, peçam à IA um título com palavra-chave que essa persona pesquisaria.",
-  "Confiram se o título é de Atenção ou de Interesse, como no jogo."]),
+  'Escolham a primeira persona na bancada e leiam as 3 ações que a IA deu para ela.',
+  'Marquem só o que as ações cumprem: etapa certa, não interrompe, cabe no bolso do cliente, fala com a persona, é concreta. Passem o mouse no botão para ver a explicação de cada um.',
+  'O que ficar desmarcado vira um ajuste no fim do prompt. Façam o mesmo com as outras 2 personas.',
+  'Copiem o prompt com os ajustes, rodem de novo e colem a nova versão no diário. Repitam até as 9 ações passarem.',
+  'Colem as 9 ações finais na grade "Resultado final da IA".',
+  '!Peçam à IA uma ação de <strong>Encantar</strong> para a persona que vocês acham que mais vai comprar.']),
+ dict(act="Atividade 2 · O Caminho do Lead", t="Título com palavra-chave", min=15, steps=[
+  'Para a ação de Atrair de cada persona, peçam à IA um título de post usando uma <span data-t="pc">palavra-chave</span> que essa persona digitaria no Google.',
+  'Digam se cada título é de Atenção ou de Interesse, como no jogo AIDA.']),
  dict(act="Fechamento", t="Banca do lead", min=30, steps=[
-  "Cada grupo troca de computador com o grupo ao lado e avalia a grade do outro com a mesma lista da bancada.",
-  "Dois minutos por grupo para a turma: a melhor ação das 9 e a pior que a IA sugeriu (e por que foi cortada)."]),
- dict(act="Fechamento", t="Entrega e conversa", min=25, steps=[
-  'Na aba <a href="#lab">Entrega</a>, copiem o texto com os prompts e o resultado e entreguem no Google Sala de Aula. Cada integrante entrega o mesmo texto.',
-  'Conversa final com as perguntas do fim da página. Gancho: na próxima aula, como saber se a ação deu certo (<span data-t="kpi">KPIs</span>).']),
+  'Troquem de computador com o grupo ao lado e avaliem a grade dele com a mesma lista: etapa certa, não interrompe, cabe no bolso, fala com a persona, é concreta.',
+  'Devolvam com um comentário: a melhor ação e uma que precisa melhorar.',
+  'Contem para a turma a melhor ação do grupo e a sugestão mais sem sentido que a IA deu (e por que vocês cortaram).']),
+ dict(act="Fechamento", t="Entrega", min=25, steps=[
+  'Abram a aba <a href="#lab">Entrega</a> e vejam se aparece algum aviso de "falta". Completem o que faltar.',
+  'Copiem a entrega 1 e colem na Atividade 1 do Google Sala de Aula. Façam o mesmo com a entrega 2 na Atividade 2.',
+  'Cada integrante do grupo entrega o mesmo texto na sua conta.']),
 ],
 G={
  "inb":["Inbound marketing","Marketing de atração: a marca cria conteúdo útil e o cliente vem até ela, em vez de ser interrompido por propaganda."],
@@ -99,3 +107,97 @@ rub=[
  ["Senso crítico",["Colou a resposta da IA sem avaliar.","Avaliou com a lista e melhorou o prompt pelo menos uma vez.","Explicou na banca uma sugestão da IA que foi cortada e por quê."]],
 ],
 )
+
+D["guia"] = '''<p class="eyebrow sec-eb">Antes de escrever o prompt</p>
+<h2>Guia do bom prompt: os 5 pilares</h2>
+<div class="pguide">
+  <p>A IA não conhece o cliente de vocês, não sabe o que vocês querem e não adivinha o jeito que a resposta deve vir. Tudo o que ela sabe é o que está escrito no <span data-t="prompt">prompt</span>. Por isso, um bom prompt responde a 5 perguntas. Cada resposta é um <strong>pilar</strong>.</p>
+
+  <div class="pillar">
+    <h3><span>Pilar 1</span>Papel</h3>
+    <p class="q">Pergunta que responde: quem a IA deve ser nesta conversa?</p>
+    <p>É dar à IA uma profissão ou especialidade. Pensem assim: se vocês pedirem uma receita de bolo a um engenheiro e a uma confeiteira, as respostas vão ser diferentes. Quando a IA "veste" um papel, ela usa o vocabulário, o cuidado e o tipo de ideia de quem trabalha com aquilo.</p>
+    <ul>
+      <li>Comecem com "Você é…" ou "Aja como…".</li>
+      <li>Sejam específicos: "estrategista de marketing" é bom; "estrategista de marketing para pequenos negócios de bairro" é melhor, porque já evita ideias caras de empresa grande.</li>
+      <li>Um papel por prompt. "Você é designer, advogado e nutricionista" confunde.</li>
+    </ul>
+    <div class="cmp"><div class="bad"><b>Fraco</b>(nenhum papel) "crie personas"</div><div class="ok"><b>Forte</b>"Você é um estrategista de marketing digital especializado em pequenos negócios de bairro."</div></div>
+  </div>
+
+  <div class="pillar">
+    <h3><span>Pilar 2</span>Contexto</h3>
+    <p class="q">Pergunta que responde: qual é a situação?</p>
+    <p>É tudo o que a IA precisa saber para não responder no escuro: quem é o cliente, o que ele vende, onde fica, qual é o problema, quem já compra dele. Sem contexto, a IA preenche as lacunas com o que é mais comum na internet, e a resposta fica genérica: serve para qualquer negócio e não serve para o de vocês.</p>
+    <ul>
+      <li>Nome e tipo do negócio: "Padaria Pão da Vila, padaria de bairro".</li>
+      <li>O problema real: "o pão das 17h sobra todo dia".</li>
+      <li>Detalhes que só vocês sabem: bairro, faixa de preço, horário, quem já é cliente.</li>
+      <li>Regra prática: se uma pessoa que nunca viu o cliente lesse o prompt, ela entenderia a situação?</li>
+    </ul>
+    <div class="cmp"><div class="bad"><b>Fraco</b>"para uma padaria"</div><div class="ok"><b>Forte</b>"Meu cliente é a Padaria Pão da Vila, uma padaria de bairro em uma rua residencial. As vendas caem à tarde e o pão das 17h sobra todo dia."</div></div>
+  </div>
+
+  <div class="pillar">
+    <h3><span>Pilar 3</span>Tarefa</h3>
+    <p class="q">Pergunta que responde: o que exatamente a IA deve fazer?</p>
+    <p>É o pedido em si, com um verbo de ação e a quantidade. Pedido vago gera resposta vaga. A tarefa diz <strong>o que</strong> fazer, <strong>quantos</strong> e <strong>com qual objetivo</strong>.</p>
+    <ul>
+      <li>Usem um verbo claro: crie, liste, compare, reescreva, resuma.</li>
+      <li>Digam a quantidade: "3 personas", não "algumas personas".</li>
+      <li>Digam o critério que importa: "cada uma com um motivo diferente para comprar".</li>
+      <li>Uma tarefa principal por prompt. Se precisar de duas coisas, façam dois prompts em sequência.</li>
+    </ul>
+    <div class="cmp"><div class="bad"><b>Fraco</b>"fale sobre os clientes"</div><div class="ok"><b>Forte</b>"Crie 3 personas diferentes de clientes para esse negócio. Cada uma precisa ter um motivo diferente para comprar."</div></div>
+  </div>
+
+  <div class="pillar">
+    <h3><span>Pilar 4</span>Formato</h3>
+    <p class="q">Pergunta que responde: como a resposta deve vir?</p>
+    <p>É o "molde" da resposta: tabela, lista, tópicos, texto curto, quantas linhas. Quando vocês definem o formato, a resposta já chega organizada e fica fácil comparar e copiar para a entrega.</p>
+    <ul>
+      <li>Digam o tipo: tabela, lista numerada, tópicos.</li>
+      <li>Digam quais informações querem: no caso da persona, nome, idade, profissão, rotina, desejo, objeção e onde procura informação.</li>
+      <li>Digam o tamanho quando importar: "no máximo 2 linhas por item".</li>
+    </ul>
+    <div class="cmp"><div class="bad"><b>Fraco</b>(sem formato) a IA devolve 3 parágrafos longos e misturados</div><div class="ok"><b>Forte</b>"Responda em uma tabela com as colunas: nome, idade, profissão, rotina, o que mais deseja, o que impede a compra e onde procura informação."</div></div>
+  </div>
+
+  <div class="pillar">
+    <h3><span>Pilar 5</span>Restrições</h3>
+    <p class="q">Pergunta que responde: o que a IA NÃO pode fazer?</p>
+    <p>São os limites. A IA tenta sempre agradar e, para isso, às vezes inventa números, exagera ou sugere coisas fora da realidade do cliente. As restrições cortam isso antes de acontecer.</p>
+    <ul>
+      <li>Proibam invenção: "não invente números exatos; se for suposição, escreva hipótese".</li>
+      <li>Limitem o orçamento e os recursos: "o cliente só tem celular, Instagram e WhatsApp".</li>
+      <li>Definam a linguagem: "use linguagem simples, sem termos em inglês".</li>
+      <li>Digam o que evitar: "nada de anúncio que interrompe", "não use estereótipos".</li>
+    </ul>
+    <div class="cmp"><div class="bad"><b>Fraco</b>(sem restrição) "Carla gasta R$ 400 por mês em pães"</div><div class="ok"><b>Forte</b>"Não invente números exatos (renda, gastos, pesquisas). Se for uma suposição, escreva hipótese. Use linguagem simples."</div></div>
+  </div>
+
+  <div class="pillar">
+    <h3><span>Juntando tudo</span>Um prompt com os 5 pilares</h3>
+    <div class="outtxt">[Papel] Você é um estrategista de marketing digital especializado em pequenos negócios de bairro.
+
+[Contexto] Meu cliente é a Padaria Pão da Vila, uma padaria de bairro. As vendas caem à tarde e o pão das 17h sobra todo dia.
+
+[Tarefa] Crie 3 personas diferentes de clientes para esse negócio. Cada uma precisa ter um motivo diferente para comprar.
+
+[Formato] Responda em uma tabela com: nome, idade, profissão, rotina, o que mais deseja, o que impede a compra e onde procura informação.
+
+[Restrições] Não invente números exatos. Se for suposição, escreva "hipótese". Use linguagem simples.</div>
+    <p class="muted" style="font-size:.85rem">As etiquetas entre colchetes são só para vocês verem os pilares. No prompt de verdade, podem tirar.</p>
+  </div>
+
+  <div class="pillar">
+    <h3><span>Dicas extras</span>Para conversar melhor com a IA</h3>
+    <ul>
+      <li><strong>O primeiro prompt raramente é o último.</strong> Leiam a resposta, vejam o que faltou e peçam de novo, dizendo o que mudar: "a persona 2 está parecida com a 1, troque por alguém que compra para a família".</li>
+      <li><strong>Peçam que a IA pergunte antes.</strong> Terminem com "se faltar alguma informação, me pergunte antes de responder".</li>
+      <li><strong>Deem um exemplo</strong> quando quiserem um estilo: "a ação deve ser concreta, como: reels de 15 segundos da fornada às 17h".</li>
+      <li><strong>Desconfiem de números e certezas.</strong> A IA escreve com confiança mesmo quando está chutando. Confiram antes de entregar.</li>
+      <li><strong>Nunca coloquem dados pessoais reais</strong> (nome completo, telefone, CPF de clientes) no prompt.</li>
+    </ul>
+  </div>
+</div>'''

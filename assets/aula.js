@@ -55,6 +55,7 @@ const isX=st=>st.charAt(0)==='!';
 const ess=s=>s.steps.filter(st=>!isX(st)).length;
 function buildStages(){
   let lastAct=null;
+  const hold=$('briefHold');if(hold)document.querySelectorAll('#stages .inbrief').forEach(e=>hold.append(e));
   $('stages').innerHTML=STAGES.map((s,i)=>{
     const actTag=s.act&&s.act!==lastAct?`<p class="eyebrow stage-act">${s.act}</p>`:'';lastAct=s.act||lastAct;
     return `
@@ -66,6 +67,7 @@ function buildStages(){
     </div>
     <ol>${s.steps.map((st,j)=>`<li id="li${i}-${j}"${isX(st)?' class="extra"':''}><input type="checkbox" id="c${i}-${j}"><label for="c${i}-${j}">${isX(st)?'<span class="xtra">Desafio extra</span> '+st.slice(1):st}</label></li>`).join('')}</ol>
    </article>`}).join('');
+  STAGES.forEach((s,i)=>(s.before||[]).forEach(id=>{const e=document.getElementById(id);if(e)$('stage'+i).before(e)}));
   document.querySelectorAll('.stage input').forEach(cb=>{
     cb.checked=!!ck[cb.id];
     cb.onchange=()=>{ck[cb.id]=cb.checked;store.set('checks2',ck);updateProg()};
