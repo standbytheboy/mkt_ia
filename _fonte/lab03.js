@@ -152,3 +152,8 @@ async function docx(k){const t=$('toastN'+k);try{t.textContent='Gerando arquivo�
  z.file('word/document.xml',`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><w:body>${body}<w:sectPr><w:pgSz w:w="11906" w:h="16838"/><w:pgMar w:top="1134" w:right="1134" w:bottom="1134" w:left="1134" w:header="708" w:footer="708" w:gutter="0"/></w:sectPr></w:body></w:document>`);
  t.textContent=(await save(await z.generateAsync({type:'blob',mimeType:'application/vnd.openxmlformats-officedocument.wordprocessingml.document'}),fname(k,'docx')))?'Arquivo baixado. Anexe no Google Sala de Aula.':'Download cancelado.'}catch(e){t.textContent='Não deu para gerar o arquivo. Usem Copiar texto.'}t.classList.add('on');setTimeout(()=>{t.textContent=''},6000)}
 [1,2].forEach(k=>{$('pdfN'+k).onclick=()=>pdf(k);$('docN'+k).onclick=()=>docx(k)});
+
+/* guia do bom prompt: fica fechado no fim da página e abre pelo link do passo a passo */
+let guiaOrigem=null;
+document.addEventListener('click',e=>{const a=e.target.closest('a.toguia');if(a){e.preventDefault();guiaOrigem=a;const g=$('guia');g.open=true;g.scrollIntoView({behavior:'smooth',block:'start'});return}
+ if(e.target.closest('#guiaVolta')){e.preventDefault();$('guia').open=false;(guiaOrigem||document.querySelector('a.toguia')).closest('li').scrollIntoView({behavior:'smooth',block:'center'})}});

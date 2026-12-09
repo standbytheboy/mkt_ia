@@ -27,12 +27,13 @@ acts=[
   erros=['<strong>Ação vaga:</strong> "usar redes sociais" não é ação. "Reels de 15 s da fornada, toda tarde às 17h" é.','<strong>Etapa trocada:</strong> pedir e-mail é Converter, não Atrair. E-mail com novidade para quem já é lead é Relacionar.','<strong>Estratégia de empresa grande:</strong> webinar, anúncio na TV ou aplicativo próprio não cabem no orçamento de uma padaria.','<strong>Mesma ação para as 3 personas:</strong> se a ação serve para todo mundo, não foi pensada para ninguém.']),
 ],
 STAGES=[
- dict(act="Atividade 1 · Três Pessoas, Um Negócio", t="Escolher o negócio", min=5, before=["brief1","guia"], steps=[
+ dict(act="Atividade 1 · Três Pessoas, Um Negócio", t="Escolher o negócio", min=5, before=["brief1"], steps=[
   'Abram a aba <a href="#lab">Personas</a> e escolham o cliente que o grupo usou na aula passada.',
   'Se preferirem outro produto ou serviço, escolham "Outro produto ou serviço" e preencham o nome, o que ele vende e o problema que ele tem.']),
  dict(act="Atividade 1 · Três Pessoas, Um Negócio", t="Prompt v1 e v2", min=20, steps=[
   'Escrevam o <strong>prompt v1</strong> do jeito de vocês, sem olhar o guia, pedindo 3 <span data-t="persona">personas</span> para o negócio. Rodem na IA.',
   'Colem o v1 no <strong>diário de prompts</strong> da aba Personas. Ele faz parte da entrega, mesmo que tenha ficado fraco.',
+  'Abram o <a href="#guia" class="toguia">Guia do bom prompt</a> e leiam os 5 pilares com calma: papel, contexto, tarefa, formato e restrições. Cada pilar tem um exemplo fraco e um forte. No fim do guia, o link "Voltar ao passo a passo" traz vocês de volta para cá.',
   'Releiam o v1 com o guia do bom prompt e marquem na bancada os pilares que ele tinha: papel, contexto, tarefa, formato e restrições.',
   'Escrevam o <strong>prompt v2</strong> acrescentando os pilares que faltaram. A bancada mostra um modelo com o que faltou destacado: usem como inspiração e ajustem ao negócio de vocês.',
   'Rodem o v2, colem no diário e comparem as duas respostas: o que melhorou?',
@@ -100,9 +101,7 @@ rub=[
 ],
 )
 
-D["guia"] = '''<p class="eyebrow sec-eb">Antes de escrever o prompt</p>
-<h2>Guia do bom prompt: os 5 pilares</h2>
-<div class="pguide">
+D["guia"] = '''<div class="pguide">
   <p>A IA não conhece o cliente de vocês, não sabe o que vocês querem e não adivinha o jeito que a resposta deve vir. Tudo o que ela sabe é o que está escrito no <span data-t="prompt">prompt</span>. Por isso, um bom prompt responde a 5 perguntas. Cada resposta é um <strong>pilar</strong>.</p>
 
   <div class="pillar">

@@ -32,7 +32,11 @@ for n in sys.argv[1:] or sorted(p.stem[1:] for p in F.glob('a[0-9][0-9].py')):
     D=m.load(n); h=m.page(D)
     # o pedido de cada atividade vai para dentro do passo a passo, logo antes dos passos dela
     blocos=''.join(f'<div class="inbrief" id="brief{i+1}">{m.act_html(i+1,a)}</div>' for i,a in enumerate(D['acts']))
-    if D.get('guia'): blocos+=f'<div class="inbrief" id="guia">{D["guia"]}</div>'
+    if D.get('guia'):
+        guia=('<section class="glosssec"><details class="glossbox" id="guia"><summary><span><h2>Guia do bom prompt: os 5 pilares</h2>'
+              '<span class="muted">Usado na Atividade 1. Clique para abrir.</span></span></summary>'
+              f'<div style="padding-top:14px">{D["guia"]}<p style="margin-top:16px"><a href="#voltaguia" class="btn primary" id="guiaVolta">Voltar ao passo a passo</a></p></div></details></section>')
+        h=re.sub(r'(<section aria-labelledby="h-gloss" class="glosssec">.*?</section>)',lambda mm:mm.group(1)+'\n  '+guia,h,count=1,flags=re.S)
     h=re.sub(r'\n  <section aria-labelledby="h-brief">.*?</section>\n','\n',h,count=1,flags=re.S)
     h=h.replace('<div class="stages" id="stages"></div>',f'<div id="briefHold">{blocos}</div>\n    <div class="stages" id="stages"></div>',1)
     h=h.replace('<p class="eyebrow sec-eb">02 · Execução</p><h2 id="h-steps">Passo a passo</h2>','<p class="eyebrow sec-eb">01 · A aula</p><h2 id="h-steps">Atividades e passo a passo</h2>')
