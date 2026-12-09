@@ -1,0 +1,591 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Caminho do Lead</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap">
+<script>try{var t=localStorage.getItem("site_theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+<link rel="stylesheet" href="assets/aula.css">
+</head>
+<body>
+<!-- Página gerada por _fonte/gerar.py a partir de _fonte/a03.py: edite a fonte, não este arquivo. -->
+<header class="snav"><div class="in"><a class="brand" href="./"><span>Marketing Digital com IA</span></a><nav class="lk" aria-label="Site"><a href="./">Aulas</a></nav><span class="crumb">Aula 03</span><button type="button" class="themebtn" id="themeBtn" aria-label="Alternar entre modo claro e escuro" title="Modo claro ou escuro"><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></svg><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg></button></div></header>
+<div class="bar" role="region" aria-label="Cronômetro e progresso">
+  <div class="bar-in">
+    <div class="timer">
+      <span class="clock" id="clock">--:--</span>
+      <span class="lbl" id="clockLbl">Nenhuma etapa em andamento</span>
+      <button class="btn sm" id="tPause" hidden>Pausar</button>
+      <button class="btn sm" id="tReset" hidden>Zerar</button>
+    </div>
+    <div class="prog"><div class="track"><div class="fill" id="progFill"></div></div><span id="progTxt">0/0</span></div>
+  </div>
+</div>
+
+<div class="wrap">
+  <header class="top">
+    <p class="eyebrow">Marketing Digital com IA · Aula 03 · Personas e estratégias de inbound com IA</p>
+    <h1>Caminho do Lead</h1>
+    <p class="lede">Ontem a agência falou com o cliente. Hoje ela aprende a <strong>atrair quem procura, em vez de interromper quem não pediu</strong>. Cada grupo cria 3 personas com IA e monta, para cada uma, o caminho do lead: uma ação para Atrair, uma para Converter e uma para Relacionar.</p>
+    <p class="muted" style="font-size:.88rem">Palavras sublinhadas com pontilhado têm explicação: toque nelas. A lista completa fica no fim da página.</p>
+    <div class="chips"><span class="chip">4 horas · 2 atividades</span><span class="chip">Mesmos grupos de ontem</span><span class="chip">IA de texto</span><span class="chip">Entrega: prompts + resultado da IA</span></div>
+    <p class="biblink">A aula segue os slides de Inbound marketing e AIDA. A <a href="#lab">bancada</a> tem o jogo do funil, o montador de prompts das personas, o jogo AIDA, o avaliador das estratégias e o texto pronto para entregar no Google Sala de Aula.</p>
+    <aside class="format" aria-labelledby="h-fmt">
+      <div><p class="eyebrow">Formato</p><h3 id="h-fmt">Mesmos grupos de 3 ou 4: cada grupo continua sendo uma agência</h3></div>
+      <div class="roles"><div class="role"><strong>Atendimento</strong><p>Conversa com a IA: cola, ajusta e roda os prompts.</p></div><div class="role"><strong>Redação</strong><p>Guarda cada versão do prompt no diário e corta o que sobra nas respostas.</p></div><div class="role"><strong>Estratégia</strong><p>Confere se cada ação está na etapa certa do inbound.</p></div><div class="role"><strong>Advogado do cliente</strong><p>Pergunta sempre: o cliente consegue fazer isso com o dinheiro e o tempo que tem?</p></div></div>
+      <ul class="tight"><li>Quem preferir pode escolher outro produto ou serviço, desde que seja um negócio real ou possível do bairro.</li><li>Passos com o selo <span class="xtra">Desafio extra</span> são opcionais: façam se sobrar tempo.</li></ul>
+    </aside>
+  </header>
+
+  <section aria-labelledby="h-brief">
+    <p class="eyebrow sec-eb">01 · O pedido</p><h2 id="h-brief">As duas atividades de hoje</h2>
+    <div class="acts">
+      <div class="grid2">
+        <div class="brief">
+          <div class="act-h"><p class="eyebrow">Atividade 1 · Bloco 1 · 40 min</p></div>
+          <h3>Três Pessoas, Um Negócio</h3>
+          <blockquote>O cliente gostou da persona de ontem, mas fez uma pergunta: <em>"Só essa pessoa compra de mim?"</em> Nenhum negócio vive de um tipo só de cliente. A agência precisa descobrir <strong>3 personas bem diferentes</strong> para o mesmo produto ou serviço, usando IA, e mostrar os prompts que usou.</blockquote>
+          <details class="exdet">
+            <summary>No exemplo: Padaria Pão da Vila</summary>
+            <div>
+              <p class="note">É um modelo de como a resposta pode ficar, não um gabarito. O cliente de vocês é outro.</p>
+              <p><strong>Cliente:</strong> Padaria Pão da Vila.</p>
+              <p><strong>Prompt v1:</strong> "crie 3 personas para uma padaria". Vieram 3 "Marias" quase iguais, todas "amam pão artesanal".</p>
+              <p><strong>Prompt v2:</strong> com papel, contexto do bairro, tarefa, formato em tabela e a restrição "as 3 precisam ter motivos diferentes para comprar". Saíram:</p>
+              <p>1. <strong>Seu Roberto, 52</strong>, motorista de aplicativo: passa às 17h30 e quer pão quentinho para o café da noite.<br>2. <strong>Carla, 34</strong>, mãe de dois: precisa de lanche prático para a escola das crianças.<br>3. <strong>Júlia, 19</strong>, estudante que trabalha em casa: quer um lugar com café bom e tomada.</p>
+              <p class="muted"><strong>Por que funciona:</strong> cada persona compra por um motivo diferente. Isso vai gerar 3 estratégias diferentes na Atividade 2.</p>
+            </div>
+          </details>
+        </div>
+        <div class="side">
+          <div class="box yours">
+            <h3>Entrega</h3>
+            <p><strong>Os prompts usados</strong> (todas as versões, do primeiro ao final) e as 3 personas que a IA gerou, já revisadas pelo grupo.</p>
+          </div>
+          <div class="box">
+            <h3>Pronto quando</h3>
+            <ul class="tight"><li>As 3 personas compram por motivos diferentes.</li><li>Cada persona tem nome, idade, rotina, desejo, objeção e onde procura informação.</li><li>O diário tem pelo menos 2 versões do prompt e o grupo sabe dizer o que mudou de uma para outra.</li></ul>
+          </div>
+          <div class="box">
+            <h3>Erros comuns</h3>
+            <ul class="tight"><li><strong>3 personas iguais com nomes diferentes:</strong> se as três querem a mesma coisa, é uma persona só.</li><li><strong>Entregar só o prompt final:</strong> a atividade pede os prompts que usaram. A primeira versão, mesmo ruim, conta.</li><li><strong>Aceitar dado inventado:</strong> "Carla gasta R$ 400 por mês em pão" é chute da IA. Tirem ou marquem como hipótese.</li></ul>
+          </div>
+        </div>
+      </div>
+      <div class="grid2">
+        <div class="brief">
+          <div class="act-h"><p class="eyebrow">Atividade 2 · Bloco 2 · 60 min</p></div>
+          <h3>O Caminho do Lead</h3>
+          <blockquote>Agora o cliente quer saber: <em>"Como essas 3 pessoas vão me achar e virar cliente?"</em> A agência vai pedir à IA <strong>estratégias de captação de leads</strong> para cada persona, seguindo as etapas do inbound. Se a resposta não fizer sentido, o grupo melhora o prompt até ficar bom.</blockquote>
+          <details class="exdet">
+            <summary>No exemplo: Padaria Pão da Vila</summary>
+            <div>
+              <p class="note">É um modelo de como a resposta pode ficar, não um gabarito. O cliente de vocês é outro.</p>
+              <p><strong>Seu Roberto (motorista):</strong> <em>Atrair:</em> reels de 15 segundos "a fornada das 17h saindo do forno", com a localização marcada. <em>Converter:</em> QR code no balcão: "cadastre seu WhatsApp e ganhe 1 pão de queijo na próxima". <em>Relacionar:</em> mensagem às 17h10 nos dias de fornada especial.</p>
+              <p><strong>Carla (mãe):</strong> <em>Atrair:</em> carrossel "5 lanches da escola com o que tem na padaria". <em>Converter:</em> lista de lanches da semana em PDF, enviada por quem deixa o e-mail. <em>Relacionar:</em> e-mail toda segunda com o cardápio de lanches da semana.</p>
+              <p><strong>Júlia (estudante):</strong> <em>Atrair:</em> post "o cantinho com tomada e café a R$ 5" com palavras que ela pesquisa, como "café para estudar perto de mim". <em>Converter:</em> cartão fidelidade digital com cadastro. <em>Relacionar:</em> aviso no WhatsApp quando chega bolo novo.</p>
+              <p class="muted"><strong>Por que funciona:</strong> cada ação está na etapa certa, nenhuma interrompe ninguém e todas cabem no bolso de uma padaria de bairro. Na primeira versão, a IA sugeriu "anúncio na TV" e "webinar", e o grupo cortou com o prompt v2.</p>
+            </div>
+          </details>
+        </div>
+        <div class="side">
+          <div class="box yours">
+            <h3>Entrega</h3>
+            <p><strong>O prompt final e o resultado da IA:</strong> para cada uma das 3 personas, 1 ação para Atrair, 1 para Converter e 1 para Relacionar.</p>
+          </div>
+          <div class="box">
+            <h3>Pronto quando</h3>
+            <ul class="tight"><li>São 9 ações: 3 personas × Atrair, Converter e Relacionar.</li><li>Cada ação diz o canal, o conteúdo e o que o lead ganha.</li><li>Nenhuma ação interrompe a pessoa (isso seria outbound).</li><li>O grupo avaliou a resposta da IA com a lista da bancada e melhorou o prompt pelo menos uma vez.</li></ul>
+          </div>
+          <div class="box">
+            <h3>Erros comuns</h3>
+            <ul class="tight"><li><strong>Ação vaga:</strong> "usar redes sociais" não é ação. "Reels de 15 s da fornada, toda tarde às 17h" é.</li><li><strong>Etapa trocada:</strong> pedir e-mail é Converter, não Atrair. E-mail com novidade para quem já é lead é Relacionar.</li><li><strong>Estratégia de empresa grande:</strong> webinar, anúncio na TV ou aplicativo próprio não cabem no orçamento de uma padaria.</li><li><strong>Mesma ação para as 3 personas:</strong> se a ação serve para todo mundo, não foi pensada para ninguém.</li></ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="h-steps">
+    <div>
+      <p class="eyebrow sec-eb">02 · Execução</p><h2 id="h-steps">Passo a passo</h2>
+      <p class="muted">A Direção lê cada etapa em voz alta e o Tempo inicia o cronômetro. Marquem os passos ao concluir: o progresso fica salvo neste navegador.</p>
+    </div>
+    <div class="stages" id="stages"></div>
+  </section>
+
+  <section aria-labelledby="h-lab" id="lab">
+    <div>
+      <p class="eyebrow sec-eb">03 · Laboratório</p><h2 id="h-lab">Bancada do inbound</h2>
+      <p class="muted">Jogo do funil, montador de prompts para as personas, jogo AIDA, avaliador das estratégias e o texto de entrega pronto para o Google Sala de Aula. O que a turma faz aqui fica salvo neste navegador.</p>
+    </div>
+    <style>#pOut mark{background:var(--accent-soft);color:inherit;border-radius:3px;padding:0 2px}</style>
+    <div class="tabs" role="tablist" aria-label="Ferramentas da bancada">
+      <button role="tab" id="tabF" aria-controls="panelF">Funil</button>
+      <button role="tab" id="tabP" aria-controls="panelP">Personas</button>
+      <button role="tab" id="tabA" aria-controls="panelA">AIDA</button>
+      <button role="tab" id="tabE" aria-controls="panelE">Estratégias</button>
+      <button role="tab" id="tabN" aria-controls="panelN">Entrega</button>
+    </div>
+
+    <div class="labpanel" id="panelF" role="tabpanel" aria-labelledby="tabF">
+      <div class="lab">
+        <div class="controls">
+          <div class="rowcard"><div class="rh"><span id="fN"></span><span id="fScore"></span></div>
+            <p class="muted" style="margin:0;font-size:.85rem">Padaria Pão da Vila. Em que etapa está esta ação?</p>
+            <p id="fT" style="font-family:var(--f-display);font-weight:700;font-size:1.3rem;line-height:1.25;margin:0"></p>
+            <div class="toggles" id="fO"></div>
+          </div>
+          <div class="labrow"><button type="button" class="btn primary" id="fShow">Mostrar resposta</button><button type="button" class="btn" id="fPrev">Anterior</button><button type="button" class="btn" id="fNext">Próxima</button></div>
+        </div>
+        <div class="preview">
+          <p class="eyebrow">Por que é essa etapa</p>
+          <div class="outtxt" id="fWhy" data-empty='A turma vota levantando a mão. Depois, cliquem na etapa escolhida pela maioria e em "Mostrar resposta".'></div>
+          <div class="stat" style="grid-template-columns:repeat(auto-fit,minmax(130px,1fr))">
+            <div><b>Atrair</b><span>O público encontra a marca.</span></div>
+            <div><b>Converter</b><span>O visitante deixa o contato.</span></div>
+            <div><b>Relacionar</b><span>O lead é nutrido até comprar.</span></div>
+            <div><b>Encantar</b><span>O cliente volta e indica.</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="labpanel" id="panelP" role="tabpanel" aria-labelledby="tabP" hidden>
+      <div class="lab">
+        <div class="controls">
+          <div class="field"><label for="pC">Negócio</label><select id="pC"></select></div>
+          <div id="pOutro" style="display:grid;gap:8px" hidden>
+            <div class="field"><label for="oN">Nome do negócio</label><input type="text" id="oN" placeholder="Ex.: Açaí do Bairro"></div>
+            <div class="field"><label for="oS">O que vende</label><input type="text" id="oS" placeholder="Ex.: açaí e sorvetes por delivery"></div>
+            <div class="field"><label for="oP">Problema do cliente</label><input type="text" id="oP" placeholder="Ex.: vende bem só no fim de semana"></div>
+          </div>
+          <div class="rowcard"><div class="rh"><span>Partes de um bom prompt</span><span id="pScore"></span></div>
+            <p class="muted" style="margin:0;font-size:.85rem">Marquem as partes que o prompt v1 de vocês tinha. As que ficarem desmarcadas aparecem destacadas no v2.</p>
+            <div class="toggles" id="pParts"></div>
+          </div>
+        </div>
+        <div class="preview">
+          <p class="eyebrow">Prompt v2: 3 personas</p>
+          <div class="outtxt" id="pOut"></div>
+          <div class="labrow"><button type="button" class="btn primary" id="cpP">Copiar prompt</button><span class="toast" id="toastP" role="status"></span></div>
+        </div>
+      </div>
+      <div class="rowcard"><div class="rh"><span>Diário de prompts (Atividade 1)</span></div>
+        <p class="muted" style="margin:0;font-size:.85rem">Colem aqui cada versão do prompt que rodaram, mesmo as ruins. É isso que vai para a entrega.</p>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px" id="diario1"></div>
+      </div>
+      <div class="rowcard"><div class="rh"><span>As 3 personas do grupo</span></div>
+        <p class="muted" style="margin:0;font-size:.85rem">Depois de revisar o que a IA gerou: nome, idade e o motivo de compra. Os cartões alimentam a aba Estratégias.</p>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px" id="pCards"></div>
+      </div>
+    </div>
+
+    <div class="labpanel" id="panelA" role="tabpanel" aria-labelledby="tabA" hidden>
+      <div class="lab">
+        <div class="controls">
+          <div class="rowcard"><div class="rh"><span id="aN"></span></div>
+            <p class="muted" style="margin:0;font-size:.85rem">Coloquem cada título na etapa do AIDA. Cada etapa aparece uma vez.</p>
+            <div id="aList" style="display:grid;gap:8px"></div>
+          </div>
+          <div class="labrow"><button type="button" class="btn primary" id="aChk">Conferir</button><button type="button" class="btn" id="aNext">Outro negócio</button></div>
+        </div>
+        <div class="preview">
+          <p class="eyebrow">Resultado</p>
+          <div class="checks" id="aMsg"></div>
+          <div class="stat" style="grid-template-columns:repeat(auto-fit,minmax(130px,1fr))">
+            <div><b>Atenção</b><span>Tema amplo que desperta curiosidade.</span></div>
+            <div><b>Interesse</b><span>Informação específica para a necessidade.</span></div>
+            <div><b>Desejo</b><span>Benefícios e vantagens.</span></div>
+            <div><b>Ação</b><span>Chamada para comprar, agendar, cadastrar.</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="labpanel" id="panelE" role="tabpanel" aria-labelledby="tabE" hidden>
+      <div class="lab">
+        <div class="controls">
+          <div class="rowcard"><div class="rh"><span>Avaliar a resposta da IA</span></div>
+            <div class="field"><label for="eP">Persona avaliada</label><select id="eP"></select></div>
+            <p class="muted" style="margin:0;font-size:.85rem">Marquem o que as 3 ações dessa persona cumprem.</p>
+            <div class="toggles" id="eChecks"></div>
+            <div class="checks" id="eMsg"></div>
+          </div>
+        </div>
+        <div class="preview">
+          <p class="eyebrow">Prompt de estratégias</p>
+          <div class="outtxt" id="eOut"></div>
+          <div class="labrow"><button type="button" class="btn primary" id="cpE">Copiar prompt</button><span class="toast" id="toastE" role="status"></span></div>
+          <p class="muted" style="font-size:.82rem;margin:0">Quando uma ação falha na avaliação, a correção entra no fim do prompt. Copiem de novo e rodem a nova versão.</p>
+        </div>
+      </div>
+      <div class="rowcard"><div class="rh"><span>Diário de prompts (Atividade 2)</span></div>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px" id="diario2"></div>
+      </div>
+      <div class="rowcard"><div class="rh"><span>Resultado final da IA</span></div>
+        <p class="muted" style="margin:0;font-size:.85rem">Colem a ação que a IA sugeriu (já revisada) em cada campo.</p>
+        <div class="tablewrap"><table id="grid"></table></div>
+      </div>
+    </div>
+
+    <div class="labpanel" id="panelN" role="tabpanel" aria-labelledby="tabN" hidden>
+      <p class="muted" style="margin:0">O texto é montado com o que o grupo preencheu nas abas Personas e Estratégias. Cada integrante cola o mesmo texto na sua entrega do Google Sala de Aula.</p>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px">
+        <div class="rowcard"><div class="rh"><span>Atividade 1 · Personas</span></div>
+          <div class="outtxt" id="n1"></div>
+          <div class="labrow"><button type="button" class="btn primary" id="cpN1">Copiar entrega 1</button><span class="toast" id="toastN1" role="status"></span></div>
+        </div>
+        <div class="rowcard"><div class="rh"><span>Atividade 2 · Estratégias</span></div>
+          <div class="outtxt" id="n2"></div>
+          <div class="labrow"><button type="button" class="btn primary" id="cpN2">Copiar entrega 2</button><span class="toast" id="toastN2" role="status"></span></div>
+        </div>
+      </div>
+      <div class="checks" id="nMsg"></div>
+    </div>
+
+  </section>
+
+  <section aria-labelledby="h-rub">
+    <div>
+      <p class="eyebrow sec-eb">04 · Autoavaliação</p><h2 id="h-rub">Rubrica do grupo</h2>
+      <p class="muted">O grupo clica no nível que descreve a entrega em cada critério. O professor usa a mesma tabela na correção da campanha.</p>
+    </div>
+    <div class="tablewrap"><table id="rubric"><thead><tr><th>Critério</th><th>Em construção</th><th>Pronto</th><th>Além</th></tr></thead><tbody></tbody></table></div>
+    <div class="verdict" id="verdict"></div>
+  </section>
+
+  <section aria-labelledby="h-talk">
+    <div><p class="eyebrow sec-eb">05 · Fechamento</p><h2 id="h-talk">Conversa com a turma</h2></div>
+    <div class="talk"><ol><li>Qual marca já atraiu vocês sem precisar interromper? O que ela fez?</li><li>Qual foi a sugestão mais sem sentido que a IA deu hoje? Como vocês perceberam?</li><li>O que mudou na resposta da IA quando o prompt ganhou contexto e restrições?</li><li>Das 3 personas, qual seria a mais fácil de virar cliente? E a mais difícil?</li></ol></div>
+  </section>
+
+  <section aria-labelledby="h-gloss" class="glosssec">
+    <details class="glossbox" id="glossbox">
+      <summary><span><h2 id="h-gloss">Termos desta aula</h2><span class="muted">Explicação rápida das palavras técnicas usadas nesta página. Clique para abrir.</span></span></summary>
+      <dl class="gloss" id="gloss"></dl>
+    </details>
+  </section>
+</div>
+<footer class="sfoot"><div class="in"><nav class="pn" aria-label="Outras aulas"><a class="prev" href="./"><small>← Voltar</small><strong>Todas as aulas</strong></a></nav><div class="bottom"><p>Marketing Digital com IA · SENAI. A campanha fica no Canva; o progresso desta página fica salvo só no navegador de quem está usando.</p><nav aria-label="Rodapé"><a href="./">Aulas</a></nav></div></div></footer>
+<div id="pop" role="tooltip" hidden></div>
+<script>window.RUB_AULA=[["Personas", "Duas ou mais personas são parecidas.", "3 personas com motivos de compra diferentes.", "Cada persona tem objeção e onde procura informação, e o grupo corrigiu o que a IA inventou."], ["Prompts", "Só um prompt, sem contexto.", "Diário com v1 e v2, e o grupo sabe dizer o que mudou.", "Prompt final com papel, contexto, tarefa, formato e restrições."], ["Inbound", "Ações vagas ou na etapa errada.", "9 ações concretas, cada uma na etapa certa.", "Ações que cabem no orçamento do cliente e se ligam entre si (Atrair leva a Converter, que leva a Relacionar)."], ["Senso crítico", "Colou a resposta da IA sem avaliar.", "Avaliou com a lista e melhorou o prompt pelo menos uma vez.", "Explicou na banca uma sugestão da IA que foi cortada e por quê."]];</script>
+<script src="assets/aula.js"></script>
+<script>
+(function(){
+const {T,$,store,copy,checks,words,esc}=DJD;
+DJD.init({
+"n": "03",
+"G": {
+"inb": [
+"Inbound marketing",
+"Marketing de atração: a marca cria conteúdo útil e o cliente vem até ela, em vez de ser interrompido por propaganda."
+],
+"outb": [
+"Outbound",
+"Marketing que interrompe: anúncio no meio do vídeo, ligação de telemarketing, panfleto na mão."
+],
+"atr": [
+"Atrair",
+"Primeira etapa do inbound: fazer o público certo encontrar a marca, com blog, SEO, redes sociais, vídeos e podcasts."
+],
+"conv": [
+"Converter",
+"Transformar o visitante em lead: ele deixa nome e e-mail ou WhatsApp em troca de algo útil (e-book, cupom, lista)."
+],
+"rel": [
+"Relacionar",
+"Nutrir o lead até ele estar pronto para comprar, com e-mails e mensagens segmentadas, automação e CRM."
+],
+"enc": [
+"Encantar",
+"Depois da venda: suporte, conteúdo exclusivo, fidelidade e indicação, para o cliente voltar e falar bem da marca."
+],
+"lead": [
+"Lead",
+"Visitante que deixou um contato e mostrou interesse. Ainda não comprou, mas já dá para conversar com ele."
+],
+"cta": [
+"CTA",
+"Chamada para ação (call to action): o botão ou frase que diz o que fazer agora. Ex.: \"Baixe a lista grátis\"."
+],
+"lp": [
+"Landing page",
+"Página com um objetivo só, geralmente um formulário para virar lead."
+],
+"nut": [
+"Nutrição de leads",
+"Sequência de conteúdos enviados ao lead para ele confiar na marca e ficar pronto para comprar."
+],
+"crm": [
+"CRM",
+"Sistema (ou planilha) que guarda os contatos e o histórico de cada cliente."
+],
+"seo": [
+"SEO",
+"Otimização para buscadores: escrever o conteúdo para aparecer quando alguém pesquisa no Google."
+],
+"pc": [
+"Palavra-chave",
+"O termo que a pessoa digita na busca, como \"café para estudar perto de mim\"."
+],
+"aida": [
+"AIDA",
+"Atenção, Interesse, Desejo e Ação: as etapas da decisão de compra. Serve para legendas e para palavras-chave."
+],
+"persona": [
+"Persona",
+"Personagem que representa um tipo de cliente, com nome, rotina, desejos e objeções."
+],
+"prompt": [
+"Prompt",
+"O pedido que a gente escreve para a IA. Bom prompt tem papel, contexto, tarefa, formato e restrições."
+],
+"kpi": [
+"KPI",
+"Indicador-chave de desempenho: o número que mostra se a ação atingiu a meta."
+]
+},
+"STAGES": [
+{
+"act": "Abertura",
+"t": "Interromper ou atrair?",
+"min": 15,
+"steps": [
+"Pergunta para a turma: qual foi a última propaganda que <strong>irritou</strong> vocês? E qual foi o último conteúdo de marca que vocês <strong>salvaram ou compartilharam</strong>?",
+"Anotem no quadro em duas colunas: \"interrompeu\" e \"eu fui atrás\". Use o slide 3 para dar o nome: <span data-t=\"inb\">inbound marketing</span>.",
+"Avisem os grupos: hoje cada agência continua com o cliente de ontem (ou escolhe outro produto ou serviço)."
+]
+},
+{
+"act": "Abertura",
+"t": "As etapas do inbound",
+"min": 30,
+"steps": [
+"Slides 4 a 7: <span data-t=\"atr\">Atrair</span>, <span data-t=\"conv\">Converter</span>, <span data-t=\"rel\">Relacionar</span> e <span data-t=\"enc\">Encantar</span>. Em cada etapa, peça um exemplo para a padaria de ontem.",
+"Jogo do funil na aba <a href=\"#lab\">Funil</a>: o professor lê a ação, os grupos levantam a mão na etapa certa (ou em \"Interrompe\").",
+"Se mais da metade errar uma ação, parem e expliquem a diferença antes de seguir."
+]
+},
+{
+"act": "Atividade 1 · Três Pessoas, Um Negócio",
+"t": "Escolher o negócio",
+"min": 5,
+"steps": [
+"Na aba <a href=\"#lab\">Personas</a>, escolham o cliente de ontem ou \"Outro produto ou serviço\" e preencham o que ele vende e o problema."
+]
+},
+{
+"act": "Atividade 1 · Três Pessoas, Um Negócio",
+"t": "Prompt v1 e v2",
+"min": 20,
+"steps": [
+"Escrevam o <strong>prompt v1</strong> do jeito de vocês, sem ajuda, rodem na IA e colem o prompt no diário.",
+"Marquem na bancada quais partes de um bom <span data-t=\"prompt\">prompt</span> o v1 tinha: papel, contexto, tarefa, formato e restrições.",
+"Montem o <strong>prompt v2</strong> com as partes que faltaram, rodem e colem no diário. Comparem as duas respostas.",
+"!Passem o v1 no <a href=\"https://promptcowboy.ai\" target=\"_blank\" rel=\"noopener\">Prompt Cowboy</a> e comparem com o v2 de vocês."
+]
+},
+{
+"act": "Atividade 1 · Três Pessoas, Um Negócio",
+"t": "Revisar as 3 personas",
+"min": 15,
+"steps": [
+"Confiram: as 3 personas compram por motivos diferentes? Se duas forem parecidas, peçam à IA para trocar uma.",
+"Riscam o que a IA inventou sem base (gastos exatos, dados de pesquisa que ninguém fez).",
+"Escrevam o nome e o motivo de compra de cada persona nos 3 cartões da aba <a href=\"#lab\">Personas</a>. Eles vão para a Atividade 2."
+]
+},
+{
+"act": "Conteúdo",
+"t": "AIDA nas palavras-chave",
+"min": 25,
+"steps": [
+"Slides 9 a 13: <span data-t=\"aida\">AIDA</span> aplicado às <span data-t=\"pc\">palavras-chave</span> e ao <span data-t=\"seo\">SEO</span>. Leia os exemplos do slide e peça um exemplo para a padaria.",
+"Jogo na aba <a href=\"#lab\">AIDA</a>: os grupos colocam 4 títulos na ordem Atenção, Interesse, Desejo e Ação.",
+"Ligação com a próxima atividade: Atenção e Interesse ajudam a Atrair; Desejo e Ação ajudam a Converter."
+]
+},
+{
+"act": "Atividade 2 · O Caminho do Lead",
+"t": "Prompt de estratégias",
+"min": 15,
+"steps": [
+"Na aba <a href=\"#lab\">Estratégias</a>, copiem o prompt montado com as 3 personas e rodem na IA.",
+"Colem o prompt no diário (é parte da entrega)."
+]
+},
+{
+"act": "Atividade 2 · O Caminho do Lead",
+"t": "Avaliar e melhorar",
+"min": 30,
+"steps": [
+"Para cada persona, passem as 3 ações pela lista de avaliação da bancada: etapa certa, não interrompe, cabe no bolso, fala com a persona, é concreta.",
+"Se alguma ação falhar, usem a sugestão da bancada para melhorar o prompt e rodem de novo. Colem a nova versão no diário.",
+"Repitam até as 9 ações passarem. Colem o resultado final nos campos da grade 3 × 3.",
+"!Peçam à IA uma ação de <strong>Encantar</strong> para a persona que mais compra."
+]
+},
+{
+"act": "Atividade 2 · O Caminho do Lead",
+"t": "Título AIDA",
+"min": 15,
+"steps": [
+"Para a ação de Atrair de cada persona, peçam à IA um título com palavra-chave que essa persona pesquisaria.",
+"Confiram se o título é de Atenção ou de Interesse, como no jogo."
+]
+},
+{
+"act": "Fechamento",
+"t": "Banca do lead",
+"min": 30,
+"steps": [
+"Cada grupo troca de computador com o grupo ao lado e avalia a grade do outro com a mesma lista da bancada.",
+"Dois minutos por grupo para a turma: a melhor ação das 9 e a pior que a IA sugeriu (e por que foi cortada)."
+]
+},
+{
+"act": "Fechamento",
+"t": "Entrega e conversa",
+"min": 25,
+"steps": [
+"Na aba <a href=\"#lab\">Entrega</a>, copiem o texto com os prompts e o resultado e entreguem no Google Sala de Aula. Cada integrante entrega o mesmo texto.",
+"Conversa final com as perguntas do fim da página. Gancho: na próxima aula, como saber se a ação deu certo (<span data-t=\"kpi\">KPIs</span>)."
+]
+}
+]
+});
+DJD.tabs([['F','tabF','panelF'],['P','tabP','panelP'],['A','tabA','panelA'],['E','tabE','panelE'],['N','tabN','panelN']]);
+const {lab,saveLab}=DJD;
+const L=lab();
+const ST=['Atrair','Converter','Relacionar','Encantar'];
+
+/* funil */
+const FN=[
+ ['Reels de 15 segundos mostrando a fornada das 17h saindo do forno, com a localização marcada.',0,'Conteúdo que faz o público do bairro descobrir a padaria. Ninguém deixou contato ainda: é Atrair.'],
+ ['QR code no balcão: "cadastre seu WhatsApp e ganhe um pão de queijo na próxima visita".',1,'A pessoa troca o contato por uma vantagem. O visitante vira lead: é Converter.'],
+ ['Panfleto entregue no semáforo para todos os carros que param.',4,'Atinge quem não pediu nada, no meio de outra atividade. Isso é interromper: outbound.'],
+ ['Mensagem no WhatsApp às 17h10 para quem se cadastrou: "a fornada especial de hoje é de pão de milho".',2,'Fala com quem já é lead, com conteúdo pensado para ele, e o prepara para comprar: é Relacionar.'],
+ ['Cartão fidelidade: a cada 10 cafés, o 11º é por conta da casa.',3,'Para quem já é cliente voltar e continuar comprando: é Encantar (fidelizar).'],
+ ['Post no blog "Como guardar o pão para ele durar 3 dias", escrito para aparecer no Google.',0,'Conteúdo útil otimizado para busca (SEO) que traz visitantes novos: é Atrair.'],
+ ['Página com formulário: "receba grátis a lista de lanches da semana para a escola".',1,'Landing page com formulário em troca de um material gratuito: é Converter.'],
+ ['Anúncio de 30 segundos que aparece antes do vídeo e não dá para pular.',4,'Interrompe o que a pessoa queria assistir. É outbound, o oposto do inbound.'],
+ ['E-mail toda segunda para os leads com o cardápio de lanches da semana.',2,'Nutrição de leads: conteúdo frequente e segmentado para quem já deixou o e-mail. É Relacionar.'],
+ ['Pesquisa de satisfação depois da encomenda de aniversário, com desconto para quem indicar um amigo.',3,'Pós-venda e programa de indicação: o cliente fica satisfeito e traz outros. É Encantar.']
+];
+const FO=[...ST,'Interrompe (outbound)'];
+let fi=0,fs=false;const fv=L.fv||{};
+function funil(){const f=FN[fi];$('fN').textContent=`Ação ${fi+1} de ${FN.length}`;$('fT').textContent=f[0];
+ const ok=Object.keys(fv).filter(k=>fv[k]===FN[k][1]).length;$('fScore').textContent=`Acertos: ${ok}/${Object.keys(fv).length}`;
+ $('fO').innerHTML=FO.map((o,k)=>`<button type="button" class="tog" data-k="${k}" aria-pressed="${fv[fi]===k}">${o}</button>`).join('');
+ $('fO').querySelectorAll('.tog').forEach(b=>b.onclick=()=>{fv[fi]=+b.dataset.k;L.fv=fv;saveLab();funil()});
+ if(fs){const hit=fv[fi]===f[1];$('fWhy').innerHTML=`<div class="checks"><div class="check ${fv[fi]===undefined?'info':hit?'ok':'bad'}"><b class="tag">${FO[f[1]].split(' ')[0]}</b><span>${esc(f[2])}</span></div></div>`}
+ else $('fWhy').textContent='';
+ $('fShow').textContent=fs?'Esconder resposta':'Mostrar resposta'}
+$('fShow').onclick=()=>{fs=!fs;funil()};$('fNext').onclick=()=>{fi=(fi+1)%FN.length;fs=false;funil()};$('fPrev').onclick=()=>{fi=(fi+FN.length-1)%FN.length;fs=false;funil()};funil();
+
+/* personas */
+const CL=[
+ {n:'Padaria Pão da Vila',s:'padaria de bairro',p:'As vendas caem à tarde e o pão das 17h sobra todo dia.'},
+ {n:'Academia Ritmo Forte',s:'academia pequena',p:'Muita gente se matricula em janeiro e some em março.'},
+ {n:'Pet Shop Focinho Feliz',s:'banho, tosa e ração',p:'O concorrente da avenida cobra menos no banho.'},
+ {n:'Brechó Segunda Chance',s:'roupas usadas',p:'Os jovens acham que brechó é "roupa velha".'},
+ {n:'Oficina do Seu Zé',s:'mecânica de carros',p:'Os clientes têm medo de serem enganados no orçamento.'},
+ {n:'Sabor de Casa Marmitas',s:'marmitas por encomenda',p:'Só os mesmos 20 clientes pedem e o WhatsApp não cresce.'},
+ {n:'Tênis & Quadra',s:'loja de tênis esportivos',p:'As pessoas experimentam na loja e compram mais barato na internet.'},
+ {n:'Studio Unhas da Lu',s:'manicure e nail design',p:'A agenda fica vazia de segunda a quarta.'}
+];
+const PARTS=[
+ ['papel','Papel',c=>'Você é um estrategista de marketing digital especializado em pequenos negócios de bairro.'],
+ ['contexto','Contexto',c=>`Meu cliente: ${c.n} (${c.s}). O problema dele: ${c.p}`],
+ ['tarefa','Tarefa',c=>'Crie 3 personas diferentes de clientes para esse negócio. Cada uma precisa ter um motivo diferente para comprar.'],
+ ['formato','Formato',c=>'Responda em uma tabela com as colunas: nome, idade, profissão, rotina de um dia comum, o que mais deseja, o que impede a compra (objeção) e onde procura informação (redes sociais, Google, WhatsApp, indicação).'],
+ ['restr','Restrições',c=>'Não invente números exatos (renda, gastos, pesquisas). Se for uma suposição, escreva "hipótese". Use linguagem simples.']
+];
+$('pC').innerHTML=CL.map((c,k)=>`<option value="${k}">${esc(c.n)}</option>`).join('')+'<option value="x">Outro produto ou serviço</option>';
+const P=L.p||(L.p={c:'0',o:{n:'',s:'',p:''},v1:{},d1:['','',''],d2:['','',''],ps:[{},{},{}],g:{}});
+$('pC').value=P.c;['n','s','p'].forEach(k=>{$('o'+k.toUpperCase()).value=P.o[k]||''});
+function biz(){if(P.c!=='x')return CL[+P.c];return{n:P.o.n||'[nome do negócio]',s:P.o.s||'[o que vende]',p:P.o.p||'[problema do cliente]'}}
+function personas(){const c=biz();$('pOutro').hidden=P.c!=='x';
+ const have=PARTS.filter(x=>P.v1[x[0]]).length;$('pScore').textContent=`O v1 tinha ${have} de ${PARTS.length}`;
+ $('pParts').innerHTML=PARTS.map(x=>`<button type="button" class="tog" data-k="${x[0]}" aria-pressed="${!!P.v1[x[0]]}">${x[1]}</button>`).join('');
+ $('pParts').querySelectorAll('.tog').forEach(b=>b.onclick=()=>{P.v1[b.dataset.k]=!P.v1[b.dataset.k];saveLab();personas()});
+ $('pOut').innerHTML=PARTS.map(x=>{const t=esc(x[2](c));return P.v1[x[0]]?t:`<mark title="Faltou no v1">${t}</mark>`}).join('\n\n');
+ render();}
+$('pC').onchange=()=>{P.c=$('pC').value;saveLab();personas()};
+['n','s','p'].forEach(k=>$('o'+k.toUpperCase()).oninput=e=>{P.o[k]=e.target.value;saveLab();personas()});
+$('cpP').onclick=()=>copy($('pOut').textContent,$('toastP'),'Copiado. Cole na IA e depois no diário.');
+function diario(id,arr,lbl){$(id).innerHTML=arr.map((v,i)=>`<div class="field"><label for="${id}_${i}">${lbl} v${i+1}</label><textarea id="${id}_${i}" placeholder="${i===0?'Cole aqui o primeiro prompt, do jeito que o grupo escreveu.':'Cole a versão melhorada.'}">${esc(v)}</textarea></div>`).join('');
+ arr.forEach((_,i)=>$(`${id}_${i}`).oninput=e=>{arr[i]=e.target.value;saveLab();render()})}
+diario('diario1',P.d1,'Prompt');diario('diario2',P.d2,'Prompt');
+$('pCards').innerHTML=P.ps.map((x,i)=>`<div class="rowcard"><div class="rh"><span>Persona ${i+1}</span></div><div class="field"><label for="pn${i}">Nome e idade</label><input type="text" id="pn${i}" placeholder="${['Ex.: Seu Roberto, 52','Ex.: Carla, 34','Ex.: Júlia, 19'][i]}"></div><div class="field"><label for="pm${i}">Quem é e por que compra</label><input type="text" id="pm${i}" placeholder="${['Ex.: motorista, quer pão quente na volta para casa','Ex.: mãe, precisa de lanche prático para a escola','Ex.: estudante, quer café bom e tomada para estudar'][i]}"></div></div>`).join('');
+P.ps.forEach((x,i)=>{$('pn'+i).value=x.n||'';$('pm'+i).value=x.m||'';$('pn'+i).oninput=e=>{x.n=e.target.value;saveLab();estr();render()};$('pm'+i).oninput=e=>{x.m=e.target.value;saveLab();estr();render()}});
+
+/* AIDA */
+const AI=[
+ ['Padaria Pão da Vila',['Café da tarde: ideias rápidas para a semana','Como escolher um pão francês fresquinho','Pão saído do forno às 17h: mais sabor e nada de pão dormido','Encomende a fornada das 17h pelo WhatsApp']],
+ ['Academia Ritmo Forte',['Como criar o hábito de se exercitar','Treino para iniciantes: o que fazer nas primeiras 4 semanas','Benefícios de treinar com professor do seu lado','Agende sua aula experimental grátis']],
+ ['Pet Shop Focinho Feliz',['Por que meu cachorro se coça tanto?','De quanto em quanto tempo dar banho no cachorro','Banho com produto hipoalergênico: pele saudável e sem coceira','Agende o banho com leva e traz hoje']],
+ ['Brechó Segunda Chance',['Dá para ter estilo gastando pouco?','Como montar looks com peças de brechó','Peças únicas por menos de R$ 50 e sem desperdício','Reserve as peças da nova arara pelo Instagram']]
+];
+const AS=['Atenção','Interesse','Desejo','Ação'];
+let ai=0,ord=[],av={};
+function shuf(n){const a=[...Array(n).keys()];for(let i=n-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+function aida(){ord=shuf(4);av={};$('aN').textContent=AI[ai][0];$('aMsg').innerHTML='';
+ $('aList').innerHTML=ord.map((k,i)=>`<div class="field"><label for="as${i}">"${esc(AI[ai][1][k])}"</label><select id="as${i}"><option value="">Escolha a etapa</option>${AS.map((s,j)=>`<option value="${j}">${s}</option>`).join('')}</select></div>`).join('');
+ ord.forEach((_,i)=>$('as'+i).onchange=e=>{av[i]=e.target.value})}
+$('aChk').onclick=()=>{const r=ord.map((k,i)=>({t:AI[ai][1][k],ok:av[i]!==undefined&&av[i]!==''&&+av[i]===k,k}));const n=r.filter(x=>x.ok).length;
+ $('aMsg').innerHTML=`<div class="check ${n===4?'ok':'warn'}"><b class="tag">${n}/4</b><span>${n===4?'Ordem certa. Atenção e Interesse atraem; Desejo e Ação convertem.':'Ainda não. Os errados mostram a etapa certa.'}</span></div>`+r.filter(x=>!x.ok).map(x=>`<div class="check bad"><b class="tag">${AS[x.k]}</b><span>${esc(x.t)}</span></div>`).join('')};
+$('aNext').onclick=()=>{ai=(ai+1)%AI.length;aida()};aida();
+
+/* estratégias */
+const EC=[
+ ['etapa','Etapa certa','Cada ação foi colocada na etapa certa. Ex.: pedir contato é Converter.','Confira se cada ação está na etapa certa: Atrair traz público novo, Converter troca algo útil pelo contato, Relacionar nutre quem já deixou o contato.'],
+ ['inb','Não interrompe','Nenhuma ação interrompe a pessoa (nada de panfleto, ligação ou anúncio que não dá para pular).','Use só ações de inbound: conteúdo que a pessoa procura ou aceita receber. Nada de anúncio que interrompe, ligação ou panfleto.'],
+ ['bolso','Cabe no bolso','Um negócio de bairro consegue fazer com pouco dinheiro e o celular.','O cliente é um negócio pequeno, sem verba para anúncio na TV, aplicativo próprio ou webinar. Sugira ações que dá para fazer com celular, Instagram, WhatsApp e Canva.'],
+ ['persona','Fala com a persona','As ações combinam com a rotina e o desejo desta persona, não com qualquer cliente.','As 3 ações de cada persona precisam ser diferentes das outras personas e usar a rotina, o desejo e o canal onde ela procura informação.'],
+ ['conc','É concreta','Cada ação diz o canal, o conteúdo e o que o lead ganha.','Para cada ação, diga o canal, o conteúdo exato (ex.: título do post) e o que a pessoa ganha.']
+];
+function pname(i){const x=P.ps[i];return (x.n||'').trim()||`Persona ${i+1}`}
+function estr(){const c=biz();
+ $('eP').innerHTML=[0,1,2].map(i=>`<option value="${i}">${esc(pname(i))}</option>`).join('');$('eP').value=P.ep||'0';
+ const ev=(P.ev=P.ev||[{},{},{}])[+$('eP').value];
+ $('eChecks').innerHTML=EC.map(x=>`<button type="button" class="tog" data-k="${x[0]}" aria-pressed="${!!ev[x[0]]}" title="${esc(x[2])}">${x[1]}</button>`).join('');
+ $('eChecks').querySelectorAll('.tog').forEach(b=>b.onclick=()=>{ev[b.dataset.k]=!ev[b.dataset.k];saveLab();estr();render()});
+ const fails=EC.filter(x=>!ev[x[0]]);
+ $('eMsg').innerHTML=fails.length?fails.map(x=>`<div class="check warn"><b class="tag">${x[1]}</b><span>${esc(x[2])}</span></div>`).join(''):'<div class="check ok"><b class="tag">ok</b><span>As ações desta persona passaram. Colem na grade e avaliem a próxima persona.</span></div>';
+ const allFails=EC.filter(x=>P.ev.some((e,i)=>Object.keys(e).length&&!e[x[0]]));
+ const ps=[0,1,2].map(i=>`${i+1}. ${pname(i)}${P.ps[i].m?': '+P.ps[i].m:''}`).join('\n');
+ let t=`Você é um estrategista de inbound marketing para pequenos negócios.\n\nCliente: ${c.n}, ${c.s}. Problema: ${c.p}\n\nPersonas:\n${ps}\n\nPara cada persona, crie estratégias de captação de leads seguindo as etapas do inbound marketing:\n- 1 ação para ATRAIR (fazer a persona encontrar a marca: redes sociais, blog, SEO, vídeos);\n- 1 ação para CONVERTER (a persona deixa nome e WhatsApp ou e-mail em troca de algo útil: cupom, lista, material grátis, formulário);\n- 1 ação para RELACIONAR (nutrir quem já deixou o contato: mensagens e e-mails segmentados).\n\nResponda em uma tabela: persona | Atrair | Converter | Relacionar.`;
+ if(allFails.length)t+=`\n\nAjustes da versão anterior:\n`+allFails.map(x=>'- '+x[3]).join('\n');
+ $('eOut').textContent=t;
+ $('grid').innerHTML=`<thead><tr><th>Persona</th>${ST.slice(0,3).map(s=>`<th>${s}</th>`).join('')}</tr></thead><tbody>`+[0,1,2].map(i=>`<tr><th>${esc(pname(i))}</th>${[0,1,2].map(j=>`<td><textarea id="g${i}${j}" aria-label="${esc(pname(i))}: ${ST[j]}" style="min-width:180px">${esc(P.g[i+''+j]||'')}</textarea></td>`).join('')}</tr>`).join('')+'</tbody>';
+ [0,1,2].forEach(i=>[0,1,2].forEach(j=>$(`g${i}${j}`).oninput=e=>{P.g[i+''+j]=e.target.value;saveLab();render()}));
+}
+$('eP').onchange=()=>{P.ep=$('eP').value;saveLab();estr()};
+$('cpE').onclick=()=>copy($('eOut').textContent,$('toastE'),'Copiado. Cole na IA e depois no diário.');
+
+/* entrega */
+function render(){const c=biz();
+ const pr=(arr)=>arr.map((v,i)=>v.trim()?`Prompt v${i+1}:\n${v.trim()}`:'').filter(Boolean).join('\n\n')||'(colem os prompts no diário)';
+ const pp=[0,1,2].map(i=>`${i+1}. ${pname(i)}${P.ps[i].m?' – '+P.ps[i].m:''}`).join('\n');
+ $('n1').textContent=`Negócio: ${c.n} (${c.s})\n\nPROMPTS USADOS\n${pr(P.d1)}\n\nPERSONAS GERADAS (revisadas pelo grupo)\n${pp}`;
+ $('n2').textContent=`Negócio: ${c.n}\n\nPROMPTS USADOS\n${pr(P.d2)}\n\nRESULTADO DA IA\n`+[0,1,2].map(i=>`${pname(i)}\n- Atrair: ${(P.g[i+'0']||'').trim()||'…'}\n- Converter: ${(P.g[i+'1']||'').trim()||'…'}\n- Relacionar: ${(P.g[i+'2']||'').trim()||'…'}`).join('\n\n');
+ const miss=[];if(P.d1.filter(v=>v.trim()).length<2)miss.push('Atividade 1: o diário precisa de pelo menos 2 versões do prompt.');
+ if(P.ps.some(x=>!(x.n||'').trim()))miss.push('Atividade 1: deem nome às 3 personas.');
+ if(!P.d2.some(v=>v.trim()))miss.push('Atividade 2: colem o prompt de estratégias no diário.');
+ const empty=9-Object.values(P.g).filter(v=>v.trim()).length;if(empty>0)miss.push(`Atividade 2: faltam ${empty} das 9 ações na grade.`);
+ $('nMsg').innerHTML=miss.length?miss.map(m=>`<div class="check warn"><b class="tag">falta</b><span>${esc(m)}</span></div>`).join(''):'<div class="check ok"><b class="tag">pronto</b><span>As duas entregas estão completas.</span></div>'}
+$('cpN1').onclick=()=>copy($('n1').textContent,$('toastN1'),'Copiado. Cole na Atividade 1 do Google Sala de Aula.');
+$('cpN2').onclick=()=>copy($('n2').textContent,$('toastN2'),'Copiado. Cole na Atividade 2 do Google Sala de Aula.');
+estr();personas();
+
+DJD.terms();
+})();
+</script>
+<script src="projetor.js" defer></script>
+</body>
+</html>

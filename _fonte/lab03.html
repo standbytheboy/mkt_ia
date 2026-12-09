@@ -1,0 +1,124 @@
+    <style>#pOut mark{background:var(--accent-soft);color:inherit;border-radius:3px;padding:0 2px}</style>
+    <div class="tabs" role="tablist" aria-label="Ferramentas da bancada">
+      <button role="tab" id="tabF" aria-controls="panelF">Funil</button>
+      <button role="tab" id="tabP" aria-controls="panelP">Personas</button>
+      <button role="tab" id="tabA" aria-controls="panelA">AIDA</button>
+      <button role="tab" id="tabE" aria-controls="panelE">Estratégias</button>
+      <button role="tab" id="tabN" aria-controls="panelN">Entrega</button>
+    </div>
+
+    <div class="labpanel" id="panelF" role="tabpanel" aria-labelledby="tabF">
+      <div class="lab">
+        <div class="controls">
+          <div class="rowcard"><div class="rh"><span id="fN"></span><span id="fScore"></span></div>
+            <p class="muted" style="margin:0;font-size:.85rem">Padaria Pão da Vila. Em que etapa está esta ação?</p>
+            <p id="fT" style="font-family:var(--f-display);font-weight:700;font-size:1.3rem;line-height:1.25;margin:0"></p>
+            <div class="toggles" id="fO"></div>
+          </div>
+          <div class="labrow"><button type="button" class="btn primary" id="fShow">Mostrar resposta</button><button type="button" class="btn" id="fPrev">Anterior</button><button type="button" class="btn" id="fNext">Próxima</button></div>
+        </div>
+        <div class="preview">
+          <p class="eyebrow">Por que é essa etapa</p>
+          <div class="outtxt" id="fWhy" data-empty='A turma vota levantando a mão. Depois, cliquem na etapa escolhida pela maioria e em "Mostrar resposta".'></div>
+          <div class="stat" style="grid-template-columns:repeat(auto-fit,minmax(130px,1fr))">
+            <div><b>Atrair</b><span>O público encontra a marca.</span></div>
+            <div><b>Converter</b><span>O visitante deixa o contato.</span></div>
+            <div><b>Relacionar</b><span>O lead é nutrido até comprar.</span></div>
+            <div><b>Encantar</b><span>O cliente volta e indica.</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="labpanel" id="panelP" role="tabpanel" aria-labelledby="tabP" hidden>
+      <div class="lab">
+        <div class="controls">
+          <div class="field"><label for="pC">Negócio</label><select id="pC"></select></div>
+          <div id="pOutro" style="display:grid;gap:8px" hidden>
+            <div class="field"><label for="oN">Nome do negócio</label><input type="text" id="oN" placeholder="Ex.: Açaí do Bairro"></div>
+            <div class="field"><label for="oS">O que vende</label><input type="text" id="oS" placeholder="Ex.: açaí e sorvetes por delivery"></div>
+            <div class="field"><label for="oP">Problema do cliente</label><input type="text" id="oP" placeholder="Ex.: vende bem só no fim de semana"></div>
+          </div>
+          <div class="rowcard"><div class="rh"><span>Partes de um bom prompt</span><span id="pScore"></span></div>
+            <p class="muted" style="margin:0;font-size:.85rem">Marquem as partes que o prompt v1 de vocês tinha. As que ficarem desmarcadas aparecem destacadas no v2.</p>
+            <div class="toggles" id="pParts"></div>
+          </div>
+        </div>
+        <div class="preview">
+          <p class="eyebrow">Prompt v2: 3 personas</p>
+          <div class="outtxt" id="pOut"></div>
+          <div class="labrow"><button type="button" class="btn primary" id="cpP">Copiar prompt</button><span class="toast" id="toastP" role="status"></span></div>
+        </div>
+      </div>
+      <div class="rowcard"><div class="rh"><span>Diário de prompts (Atividade 1)</span></div>
+        <p class="muted" style="margin:0;font-size:.85rem">Colem aqui cada versão do prompt que rodaram, mesmo as ruins. É isso que vai para a entrega.</p>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px" id="diario1"></div>
+      </div>
+      <div class="rowcard"><div class="rh"><span>As 3 personas do grupo</span></div>
+        <p class="muted" style="margin:0;font-size:.85rem">Depois de revisar o que a IA gerou: nome, idade e o motivo de compra. Os cartões alimentam a aba Estratégias.</p>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px" id="pCards"></div>
+      </div>
+    </div>
+
+    <div class="labpanel" id="panelA" role="tabpanel" aria-labelledby="tabA" hidden>
+      <div class="lab">
+        <div class="controls">
+          <div class="rowcard"><div class="rh"><span id="aN"></span></div>
+            <p class="muted" style="margin:0;font-size:.85rem">Coloquem cada título na etapa do AIDA. Cada etapa aparece uma vez.</p>
+            <div id="aList" style="display:grid;gap:8px"></div>
+          </div>
+          <div class="labrow"><button type="button" class="btn primary" id="aChk">Conferir</button><button type="button" class="btn" id="aNext">Outro negócio</button></div>
+        </div>
+        <div class="preview">
+          <p class="eyebrow">Resultado</p>
+          <div class="checks" id="aMsg"></div>
+          <div class="stat" style="grid-template-columns:repeat(auto-fit,minmax(130px,1fr))">
+            <div><b>Atenção</b><span>Tema amplo que desperta curiosidade.</span></div>
+            <div><b>Interesse</b><span>Informação específica para a necessidade.</span></div>
+            <div><b>Desejo</b><span>Benefícios e vantagens.</span></div>
+            <div><b>Ação</b><span>Chamada para comprar, agendar, cadastrar.</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="labpanel" id="panelE" role="tabpanel" aria-labelledby="tabE" hidden>
+      <div class="lab">
+        <div class="controls">
+          <div class="rowcard"><div class="rh"><span>Avaliar a resposta da IA</span></div>
+            <div class="field"><label for="eP">Persona avaliada</label><select id="eP"></select></div>
+            <p class="muted" style="margin:0;font-size:.85rem">Marquem o que as 3 ações dessa persona cumprem.</p>
+            <div class="toggles" id="eChecks"></div>
+            <div class="checks" id="eMsg"></div>
+          </div>
+        </div>
+        <div class="preview">
+          <p class="eyebrow">Prompt de estratégias</p>
+          <div class="outtxt" id="eOut"></div>
+          <div class="labrow"><button type="button" class="btn primary" id="cpE">Copiar prompt</button><span class="toast" id="toastE" role="status"></span></div>
+          <p class="muted" style="font-size:.82rem;margin:0">Quando uma ação falha na avaliação, a correção entra no fim do prompt. Copiem de novo e rodem a nova versão.</p>
+        </div>
+      </div>
+      <div class="rowcard"><div class="rh"><span>Diário de prompts (Atividade 2)</span></div>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px" id="diario2"></div>
+      </div>
+      <div class="rowcard"><div class="rh"><span>Resultado final da IA</span></div>
+        <p class="muted" style="margin:0;font-size:.85rem">Colem a ação que a IA sugeriu (já revisada) em cada campo.</p>
+        <div class="tablewrap"><table id="grid"></table></div>
+      </div>
+    </div>
+
+    <div class="labpanel" id="panelN" role="tabpanel" aria-labelledby="tabN" hidden>
+      <p class="muted" style="margin:0">O texto é montado com o que o grupo preencheu nas abas Personas e Estratégias. Cada integrante cola o mesmo texto na sua entrega do Google Sala de Aula.</p>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px">
+        <div class="rowcard"><div class="rh"><span>Atividade 1 · Personas</span></div>
+          <div class="outtxt" id="n1"></div>
+          <div class="labrow"><button type="button" class="btn primary" id="cpN1">Copiar entrega 1</button><span class="toast" id="toastN1" role="status"></span></div>
+        </div>
+        <div class="rowcard"><div class="rh"><span>Atividade 2 · Estratégias</span></div>
+          <div class="outtxt" id="n2"></div>
+          <div class="labrow"><button type="button" class="btn primary" id="cpN2">Copiar entrega 2</button><span class="toast" id="toastN2" role="status"></span></div>
+        </div>
+      </div>
+      <div class="checks" id="nMsg"></div>
+    </div>

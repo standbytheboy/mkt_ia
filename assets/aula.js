@@ -101,7 +101,7 @@ function runTimer(){
 }
 
 /* ---------- rubrica (mesmos 4 critérios em todas as aulas) ---------- */
-const RUB=[
+const RUB=window.RUB_AULA||[
  ['Clareza','Só o grupo entende a campanha.','Alguém de fora entende para quem é e o que o cliente ganha.','Curta e direta, sem nada sobrando.'],
  ['Uso da IA','Colou o que a IA deu.','Usou os prompts e ajustou o resultado ao cliente.','Fez o Desafio extra e melhorou o texto com a crítica.'],
  ['Ética','Tem informação falsa ou que ofende.','Todos os posts passaram nas 3 perguntas da revisão.','Explicou na feira o que corrigiu e por quê.'],
