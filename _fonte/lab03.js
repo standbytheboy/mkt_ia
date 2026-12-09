@@ -119,6 +119,36 @@ function render(){const c=biz();
  if(!P.d2.some(v=>v.trim()))miss.push('Atividade 2: colem o prompt de estratégias no diário.');
  const empty=9-Object.values(P.g).filter(v=>v.trim()).length;if(empty>0)miss.push(`Atividade 2: faltam ${empty} das 9 ações na grade.`);
  $('nMsg').innerHTML=miss.length?miss.map(m=>`<div class="check warn"><b class="tag">falta</b><span>${esc(m)}</span></div>`).join(''):'<div class="check ok"><b class="tag">pronto</b><span>As duas entregas estão completas.</span></div>'}
-$('cpN1').onclick=()=>copy($('n1').textContent,$('toastN1'),'Copiado. Cole na Atividade 1 do Google Sala de Aula.');
-$('cpN2').onclick=()=>copy($('n2').textContent,$('toastN2'),'Copiado. Cole na Atividade 2 do Google Sala de Aula.');
+$('cpN1').onclick=()=>copy($('n1').textContent,$('toastN1'),'Texto copiado.');
+$('cpN2').onclick=()=>copy($('n2').textContent,$('toastN2'),'Texto copiado.');
 estr();personas();
+
+/* exportar PDF e Word */
+const libs={};
+function need(src){return libs[src]||(libs[src]=new Promise((ok,no)=>{const s=document.createElement('script');s.src=src;s.onload=ok;s.onerror=()=>{delete libs[src];no(new Error('lib'))};document.head.appendChild(s)}))}
+const ENT={1:'Atividade 1 · Três Pessoas, Um Negócio',2:'Atividade 2 · O Caminho do Lead'};
+function fname(k,ext){const b=biz().n.normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^A-Za-z0-9]+/g,'_').replace(/^_|_$/g,'');return `Atividade${k}_${k==1?'Personas':'Estrategias'}_${b||'negocio'}.${ext}`}
+function lines(k){return $('n'+k).textContent.split('\n')}
+const isHead=l=>/^[A-ZÁÉÍÓÚÂÊÔÃÕÇ ()]{6,}$/.test(l.trim());
+function save(blob,name){const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},1500)}
+async function pdf(k){const t=$('toastN'+k);try{t.textContent='Gerando PDF…';t.classList.add('on');
+ await need((window.VENDOR||{}).jspdf||'assets/vendor/jspdf.umd.min.js');
+ const doc=new window.jspdf.jsPDF({unit:'mm',format:'a4'});const W=180,X=15;let y=20;
+ const put=(txt,size,bold,gap)=>{doc.setFont('helvetica',bold?'bold':'normal');doc.setFontSize(size);for(const ln of doc.splitTextToSize(txt||' ',W)){if(y>280){doc.addPage();y=20}doc.text(ln,X,y);y+=size*.45}y+=gap||0};
+ put('Marketing Digital com IA · SENAI',9,false,1);put(ENT[k],15,true,3);
+ for(const l of lines(k)){if(!l.trim()){y+=2;continue}isHead(l)?put(l.trim(),11,true,1):put(l.replace(/–/g,'-').replace(/…/g,'...'),10.5,false,.5)}
+ doc.save(fname(k,'pdf'));t.textContent='PDF baixado. Anexe no Google Sala de Aula.'}catch(e){t.textContent='Não deu para gerar o PDF. Usem Copiar texto.'}t.classList.add('on');setTimeout(()=>{t.textContent=''},6000)}
+const xe=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+const run=(txt,o={})=>`<w:r><w:rPr>${o.b?'<w:b/>':''}<w:sz w:val="${o.sz||22}"/></w:rPr><w:t xml:space="preserve">${xe(txt)}</w:t></w:r>`;
+const par=(txt,o={})=>`<w:p><w:pPr><w:spacing w:after="${o.after??80}"/></w:pPr>${txt?run(txt,o):''}</w:p>`;
+async function docx(k){const t=$('toastN'+k);try{t.textContent='Gerando arquivo…';t.classList.add('on');
+ await need((window.VENDOR||{}).jszip||'assets/vendor/jszip.min.js');
+ let body=par('Marketing Digital com IA · SENAI',{sz:18})+par(ENT[k],{b:1,sz:32,after:200});
+ for(const l of lines(k))body+=!l.trim()?par(''):isHead(l)?par(l.trim(),{b:1,sz:24,after:100}):par(l);
+ const z=new JSZip();
+ z.file('[Content_Types].xml','<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Override PartName="/word/document.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.document.main+xml"/></Types>');
+ z.file('_rels/.rels','<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="word/document.xml"/></Relationships>');
+ z.file('word/document.xml',`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><w:body>${body}<w:sectPr><w:pgSz w:w="11906" w:h="16838"/><w:pgMar w:top="1134" w:right="1134" w:bottom="1134" w:left="1134" w:header="708" w:footer="708" w:gutter="0"/></w:sectPr></w:body></w:document>`);
+ save(await z.generateAsync({type:'blob',mimeType:'application/vnd.openxmlformats-officedocument.wordprocessingml.document'}),fname(k,'docx'));
+ t.textContent='Arquivo baixado. Anexe no Google Sala de Aula.'}catch(e){t.textContent='Não deu para gerar o arquivo. Usem Copiar texto.'}t.classList.add('on');setTimeout(()=>{t.textContent=''},6000)}
+[1,2].forEach(k=>{$('pdfN'+k).onclick=()=>pdf(k);$('docN'+k).onclick=()=>docx(k)});

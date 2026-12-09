@@ -27,14 +27,6 @@ acts=[
   erros=['<strong>Ação vaga:</strong> "usar redes sociais" não é ação. "Reels de 15 s da fornada, toda tarde às 17h" é.','<strong>Etapa trocada:</strong> pedir e-mail é Converter, não Atrair. E-mail com novidade para quem já é lead é Relacionar.','<strong>Estratégia de empresa grande:</strong> webinar, anúncio na TV ou aplicativo próprio não cabem no orçamento de uma padaria.','<strong>Mesma ação para as 3 personas:</strong> se a ação serve para todo mundo, não foi pensada para ninguém.']),
 ],
 STAGES=[
- dict(act="Abertura", t="Interromper ou atrair?", min=15, steps=[
-  'Pensem na última propaganda que <strong>irritou</strong> vocês: onde ela apareceu e o que vocês estavam fazendo na hora?',
-  'Agora pensem no último conteúdo de uma marca que vocês <strong>salvaram ou mandaram para alguém</strong>. Por que ele valeu a pena?',
-  'Contem para a turma. A diferença entre os dois casos tem nome: <span data-t="outb">outbound</span> (interrompe) e <span data-t="inb">inbound</span> (atrai).']),
- dict(act="Abertura", t="As etapas do inbound", min=30, steps=[
-  'Acompanhem os slides e anotem, para cada etapa, um exemplo para o cliente do grupo: <span data-t="atr">Atrair</span>, <span data-t="conv">Converter</span>, <span data-t="rel">Relacionar</span> e <span data-t="enc">Encantar</span>.',
-  'No jogo da aba <a href="#lab">Funil</a>, leiam a ação da padaria e votem levantando a mão: em que etapa ela está? Ou ela interrompe?',
-  'Antes de ver a resposta, alguém do grupo explica o porquê do voto.']),
  dict(act="Atividade 1 · Três Pessoas, Um Negócio", t="Escolher o negócio", min=5, before=["brief1","guia"], steps=[
   'Abram a aba <a href="#lab">Personas</a> e escolham o cliente que o grupo usou na aula passada.',
   'Se preferirem outro produto ou serviço, escolham "Outro produto ou serviço" e preencham o nome, o que ele vende e o problema que ele tem.']),
@@ -73,8 +65,8 @@ STAGES=[
   'Contem para a turma a melhor ação do grupo e a sugestão mais sem sentido que a IA deu (e por que vocês cortaram).']),
  dict(act="Fechamento", t="Entrega", min=25, steps=[
   'Abram a aba <a href="#lab">Entrega</a> e vejam se aparece algum aviso de "falta". Completem o que faltar.',
-  'Copiem a entrega 1 e colem na Atividade 1 do Google Sala de Aula. Façam o mesmo com a entrega 2 na Atividade 2.',
-  'Cada integrante do grupo entrega o mesmo texto na sua conta.']),
+  'Baixem a entrega 1 em PDF ou Word (.docx) e anexem o arquivo na Atividade 1 do Google Sala de Aula. Façam o mesmo com a entrega 2 na Atividade 2.',
+  'Cada integrante do grupo anexa o mesmo arquivo na sua conta. Se o arquivo não baixar, usem o botão Copiar e colem o texto na atividade.']),
 ],
 G={
  "inb":["Inbound marketing","Marketing de atração: a marca cria conteúdo útil e o cliente vem até ela, em vez de ser interrompido por propaganda."],
