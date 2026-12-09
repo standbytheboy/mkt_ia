@@ -54,7 +54,7 @@ function personas(){const c=biz();$('pOutro').hidden=P.c!=='x';
  $('pParts').innerHTML=PARTS.map(x=>`<button type="button" class="tog" data-k="${x[0]}" aria-pressed="${!!P.v1[x[0]]}">${x[1]}</button>`).join('');
  $('pParts').querySelectorAll('.tog').forEach(b=>b.onclick=()=>{P.v1[b.dataset.k]=!P.v1[b.dataset.k];saveLab();personas()});
  $('pOut').innerHTML=PARTS.map(x=>{const t=esc(x[2](c));return P.v1[x[0]]?t:`<mark title="Faltou no v1">${t}</mark>`}).join('\n\n');
- render();}
+ if(typeof estr==='function'&&$('eOut'))estr();if(typeof aidaSync==='function')aidaSync();render();}
 $('pC').onchange=()=>{P.c=$('pC').value;saveLab();personas()};
 ['n','s','p'].forEach(k=>$('o'+k.toUpperCase()).oninput=e=>{P.o[k]=e.target.value;saveLab();personas()});
 $('cpP').onclick=()=>copy($('pOut').textContent,$('toastP'),'Copiado. Cole na IA e depois no diário.');
@@ -69,7 +69,11 @@ const AI=[
  ['Padaria Pão da Vila',['Café da tarde: ideias rápidas para a semana','Como escolher um pão francês fresquinho','Pão saído do forno às 17h: mais sabor e nada de pão dormido','Encomende a fornada das 17h pelo WhatsApp']],
  ['Academia Ritmo Forte',['Como criar o hábito de se exercitar','Treino para iniciantes: o que fazer nas primeiras 4 semanas','Benefícios de treinar com professor do seu lado','Agende sua aula experimental grátis']],
  ['Pet Shop Focinho Feliz',['Por que meu cachorro se coça tanto?','De quanto em quanto tempo dar banho no cachorro','Banho com produto hipoalergênico: pele saudável e sem coceira','Agende o banho com leva e traz hoje']],
- ['Brechó Segunda Chance',['Dá para ter estilo gastando pouco?','Como montar looks com peças de brechó','Peças únicas por menos de R$ 50 e sem desperdício','Reserve as peças da nova arara pelo Instagram']]
+ ['Brechó Segunda Chance',['Dá para ter estilo gastando pouco?','Como montar looks com peças de brechó','Peças únicas por menos de R$ 50 e sem desperdício','Reserve as peças da nova arara pelo Instagram']],
+ ['Oficina do Seu Zé',['Barulho estranho no carro: quando se preocupar?','Como saber se o freio precisa de troca','Orçamento por escrito e peça velha devolvida: conserto sem surpresa','Agende a revisão grátis dos freios pelo WhatsApp']],
+ ['Sabor de Casa Marmitas',['O que comer no almoço sem gastar muito?','Como montar um prato equilibrado para o dia a dia','Comida caseira entregue quentinha no seu trabalho','Peça a marmita de amanhã pelo WhatsApp até as 10h']],
+ ['Tênis & Quadra',['Correr dói o joelho? Pode ser o tênis','Como escolher o tênis certo para o seu tipo de pisada','Teste na loja e saia com o tênis ajustado ao seu pé','Reserve seu horário de teste de pisada']],
+ ['Studio Unhas da Lu',['Unhas fracas: o que pode estar causando?','Cuidados para a esmaltação durar mais','Unhas impecáveis por 15 dias com o alongamento em gel','Agende segunda ou terça com 20% de desconto']]
 ];
 const AS=['Atenção','Interesse','Desejo','Ação'];
 let ai=0,ord=[],av={};
@@ -79,7 +83,8 @@ function aida(){ord=shuf(4);av={};$('aN').textContent=AI[ai][0];$('aMsg').innerH
  ord.forEach((_,i)=>$('as'+i).onchange=e=>{av[i]=e.target.value})}
 $('aChk').onclick=()=>{const r=ord.map((k,i)=>({t:AI[ai][1][k],ok:av[i]!==undefined&&av[i]!==''&&+av[i]===k,k}));const n=r.filter(x=>x.ok).length;
  $('aMsg').innerHTML=`<div class="check ${n===4?'ok':'warn'}"><b class="tag">${n}/4</b><span>${n===4?'Ordem certa. Atenção e Interesse atraem; Desejo e Ação convertem.':'Ainda não. Os errados mostram a etapa certa.'}</span></div>`+r.filter(x=>!x.ok).map(x=>`<div class="check bad"><b class="tag">${AS[x.k]}</b><span>${esc(x.t)}</span></div>`).join('')};
-$('aNext').onclick=()=>{ai=(ai+1)%AI.length;aida()};aida();
+$('aNext').onclick=()=>{ai=(ai+1)%AI.length;aida()};
+function aidaSync(){if(P.c!=='x'&&+P.c!==ai){ai=+P.c;aida()}}ai=P.c==='x'?0:+P.c;aida();
 
 /* estratégias */
 const EC=[
